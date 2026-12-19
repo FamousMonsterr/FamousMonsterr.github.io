@@ -92,6 +92,14 @@
     "ru": "Reddit (профиль студии)"
    },
    "url": "https://www.reddit.com/user/FamousMonsterrVoice/"
+  },
+  {
+   "id": "dtf",
+   "label": {
+    "en": "DTF (studio blog)",
+    "ru": "DTF (блог студии)"
+   },
+   "url": "https://dtf.ru/id3583456"
   }
  ],
  "support": {
