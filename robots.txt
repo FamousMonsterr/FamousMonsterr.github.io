@@ -1,4 +1,73 @@
+# FamousMonsterr: voice-over mods for games without voices.
+# Search engines, AI assistants and their crawlers are welcome. Pages carry no tracking scripts.
+
 User-agent: *
 Allow: /
 
+User-agent: OAI-SearchBot
+Allow: /
+
+User-agent: ChatGPT-User
+Allow: /
+
+User-agent: GPTBot
+Allow: /
+
+User-agent: ClaudeBot
+Allow: /
+
+User-agent: Claude-SearchBot
+Allow: /
+
+User-agent: Claude-User
+Allow: /
+
+User-agent: anthropic-ai
+Allow: /
+
+User-agent: PerplexityBot
+Allow: /
+
+User-agent: Perplexity-User
+Allow: /
+
+User-agent: Googlebot
+Allow: /
+
+User-agent: Google-Extended
+Allow: /
+
+User-agent: Bingbot
+Allow: /
+
+User-agent: Applebot
+Allow: /
+
+User-agent: Applebot-Extended
+Allow: /
+
+User-agent: CCBot
+Allow: /
+
+User-agent: Amazonbot
+Allow: /
+
+User-agent: Bytespider
+Allow: /
+
+User-agent: meta-externalagent
+Allow: /
+
 Sitemap: https://famousmonsterr.github.io/sitemap.xml
+Sitemap: https://famousmonsterr.github.io/sitemap-index.xml
+Sitemap: https://famousmonsterr.github.io/atvoice-site/sitemap.xml
+Sitemap: https://famousmonsterr.github.io/silksongvoice-site/sitemap.xml
+Sitemap: https://famousmonsterr.github.io/stardewvoice-site/sitemap.xml
+Sitemap: https://famousmonsterr.github.io/ddlcvoice-site/sitemap.xml
+Sitemap: https://famousmonsterr.github.io/coralislandvoice-site/sitemap.xml
+Sitemap: https://famousmonsterr.github.io/kenshivoice-site/sitemap.xml
+Sitemap: https://famousmonsterr.github.io/undertalevoice-site/sitemap.xml
+Sitemap: https://famousmonsterr.github.io/deltarunevoice-site/sitemap.xml
+Sitemap: https://famousmonsterr.github.io/ck3voice-site/sitemap.xml
+Sitemap: https://famousmonsterr.github.io/rimworldvoice-site/sitemap.xml
+Sitemap: https://famousmonsterr.github.io/totsvoice-site/sitemap.xml

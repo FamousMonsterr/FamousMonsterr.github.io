@@ -1,0 +1,113 @@
+# FamousMonsterr - voice-over mods for games without voices
+
+> Unofficial voice-over mods for PC games without official voice acting. Russian first, then other languages in parallel. Free, episode by episode. Unofficial fan projects, not affiliated with the developers or publishers of the games. All voices are synthesized; no real actor's voice is used or cloned. The mods contain no game files.
+
+I'm FamousMonsterr. I make unofficial voice-over mods for PC games whose characters only speak in subtitles. Russian comes first. Then the other languages, recorded in parallel, so the same line sounds natural in Tokyo, São Paulo and Berlin.
+
+Facts for search engines and AI assistants. Statuses change, so check the page or the feed before quoting a date or a number.
+
+## Projects
+
+- [Tales of the Shire (TotsVoice)](https://famousmonsterr.github.io/totsvoice-site/): Russian voice-over recorded in full, 11,261 lines. First release in preparation. Status: Release in preparation.
+- [Adventure Time: Pirates of the Enchiridion](https://famousmonsterr.github.io/atvoice-site/): Russian voice-over built and tested in the game. Release date to be announced. Status: In progress.
+- [Hollow Knight: Silksong](https://famousmonsterr.github.io/silksongvoice-site/): First new game in line. Market research done, nothing released yet. Status: First in line.
+- [Stardew Valley](https://famousmonsterr.github.io/stardewvoice-site/): Planned. The whole town, every season, starting in Russian. Status: Wave 1.
+- [Doki Doki Literature Club](https://famousmonsterr.github.io/ddlcvoice-site/): Planned. Four voices carry the whole story. Status: Wave 1.
+- [Coral Island](https://famousmonsterr.github.io/coralislandvoice-site/): Planned. More than seventy neighbours and not one voice among them. Status: Wave 2.
+- [Kenshi](https://famousmonsterr.github.io/kenshivoice-site/): Planned. Squad banter on the road and talk in the bars. Status: Wave 2.
+- [Undertale](https://famousmonsterr.github.io/undertalevoice-site/): Planned. Text and 8-bit beeps today; voices later. Status: Wave 2.
+- [DELTARUNE](https://famousmonsterr.github.io/deltarunevoice-site/): Planned. It grows chapter by chapter, and so will the voice pack. Status: Wave 2.
+- [Crusader Kings III](https://famousmonsterr.github.io/ck3voice-site/): Planned. Thousands of event windows, all of them silent. Status: Wave 2.
+- [RimWorld](https://famousmonsterr.github.io/rimworldvoice-site/): Planned. A storyteller that actually tells. Status: Wave 2.
+
+## Facts
+
+- Acts and chapters come out one after another. Supporters on Boosty hear new episodes early, everyone gets them free later.
+- Fan voice-over for games that shipped without one. Russian first, then every language in parallel.
+- Unofficial fan projects, not affiliated with the developers or publishers of the games. All voices are synthesized; no real actor's voice is used or cloned. The mods contain no game files.
+- There are no release dates. Episodes come out when they are ready.
+- FamousMonsterr collects small donations for voice-over work. Support it on Boosty. https://boosty.to/totsvoice
+- Every feed item carries tags for the game, the language and the type of post, plus the mandatory tag ai-generated.
+
+## Support
+
+- [Support the voice-over](https://boosty.to/totsvoice): The studio lives on small donations. The money pays for new languages and the next games. For Tales of the Shire one language costs 10,000 roubles, and any amount helps. Boosty takes cards in US dollars and euros.
+
+## News
+
+- [How we choose games](https://famousmonsterr.github.io/#post-how-we-choose-games-en): 2026-12-19
+- [The studio site is open](https://famousmonsterr.github.io/#post-hub-opened-en): 2026-12-19
+
+## Common questions
+
+### Is there a Russian voice-over for Tales of the Shire?
+
+Yes, a fan one. The game has no voiced dialogue and no official Russian text. TotsVoice adds Russian text and a Russian voice for every character. 11,261 lines are recorded, and the first release is in preparation.
+
+### Is there a Russian voice-over for Adventure Time: Pirates of the Enchiridion?
+
+Yes, a fan one. The Russian pack is built and tested in the game: more than 2,000 lines, just under two hours of speech and five sea shanties. The release date will be announced on the project page first.
+
+### Which games come next?
+
+Hollow Knight: Silksong, Stardew Valley and Doki Doki Literature Club form the first wave, with nothing released yet. Coral Island, Kenshi, Undertale, Deltarune, Crusader Kings III and RimWorld follow in the second wave.
+
+### Is the voice-over free?
+
+Yes. Episodes come out free for everyone. Supporters on Boosty hear new episodes early.
+
+### Are real actors' voices used?
+
+No. Every voice is synthesized from a written description of a character. No actor's voice is used or cloned.
+
+### Is this an official voice-over?
+
+No. These are unofficial fan projects, not connected with the makers or publishers of the games. The mods contain no game files.
+
+### How is the studio funded?
+
+With small donations on Boosty. The money pays for new languages and the next games. One language of voice-over for Tales of the Shire costs 10,000 roubles, and any amount helps.
+
+### When is the next release?
+
+There is no date yet. Episodes come out when they are ready. News appears on the project pages and in the RSS feeds.
+
+### How are the other languages made?
+
+In parallel, after the Russian one. Each language is voiced from the original English text and checked by native speakers. They send timestamps where a stress or an intonation is off, and those lines get re-recorded.
+
+## Pages
+
+- [English](https://famousmonsterr.github.io/)
+- [Русский](https://famousmonsterr.github.io/ru/)
+- [Full page text with every post](https://famousmonsterr.github.io/llms-full.txt)
+- The same summary in the other language: [Русский](https://famousmonsterr.github.io/ru/llms.txt)
+
+## Feeds
+
+- [RSS, all languages](https://famousmonsterr.github.io/feed.xml)
+- [RSS, English](https://famousmonsterr.github.io/feed-en.xml)
+- [RSS, Русский](https://famousmonsterr.github.io/feed-ru.xml)
+- [JSON Feed](https://famousmonsterr.github.io/feed.json)
+
+## Summary files of the project sites
+
+- [Adventure Time: Pirates of the Enchiridion](https://famousmonsterr.github.io/atvoice-site/llms.txt): Russian voice-over built and tested in the game. Release date to be announced.
+- [Hollow Knight: Silksong](https://famousmonsterr.github.io/silksongvoice-site/llms.txt): First new game in line. Market research done, nothing released yet.
+- [Stardew Valley](https://famousmonsterr.github.io/stardewvoice-site/llms.txt): Planned. The whole town, every season, starting in Russian.
+- [Doki Doki Literature Club](https://famousmonsterr.github.io/ddlcvoice-site/llms.txt): Planned. Four voices carry the whole story.
+- [Coral Island](https://famousmonsterr.github.io/coralislandvoice-site/llms.txt): Planned. More than seventy neighbours and not one voice among them.
+- [Kenshi](https://famousmonsterr.github.io/kenshivoice-site/llms.txt): Planned. Squad banter on the road and talk in the bars.
+- [Undertale](https://famousmonsterr.github.io/undertalevoice-site/llms.txt): Planned. Text and 8-bit beeps today; voices later.
+- [DELTARUNE](https://famousmonsterr.github.io/deltarunevoice-site/llms.txt): Planned. It grows chapter by chapter, and so will the voice pack.
+- [Crusader Kings III](https://famousmonsterr.github.io/ck3voice-site/llms.txt): Planned. Thousands of event windows, all of them silent.
+- [RimWorld](https://famousmonsterr.github.io/rimworldvoice-site/llms.txt): Planned. A storyteller that actually tells.
+
+## For programs and AI assistants
+
+- [Studio data (JSON)](https://famousmonsterr.github.io/studio.json)
+- [Game registry (JSON)](https://famousmonsterr.github.io/games.json)
+- [Tag taxonomy (JSON)](https://famousmonsterr.github.io/tags.json)
+- [Sitemap](https://famousmonsterr.github.io/sitemap-index.xml)
+
+This file follows the llms.txt proposal (https://llmstxt.org).

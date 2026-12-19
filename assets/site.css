@@ -869,6 +869,54 @@ ul.feed-links {
   color: var(--ink-soft);
 }
 
+/* --- вопросы и поддержка (общий шаблон страницы игры и главный сайт) --- */
+
+.faq {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: grid;
+  gap: var(--space-3);
+  max-width: var(--measure);
+}
+
+.faq-item {
+  padding: var(--space-4) var(--space-5);
+  background: var(--card);
+  border: 1px solid var(--line);
+  border-radius: var(--radius);
+}
+
+.faq-item h3 {
+  font-family: var(--font-ui);
+  font-size: var(--text-body);
+  font-weight: 600;
+}
+
+.faq-item p {
+  margin-top: var(--space-2);
+  color: var(--ink-soft);
+}
+
+.support {
+  display: grid;
+  gap: var(--space-5);
+  padding: var(--space-5);
+  background: var(--card);
+  border: 1px solid var(--line);
+  border-radius: var(--radius);
+  max-width: var(--measure);
+}
+
+.support-free {
+  padding-top: var(--space-4);
+  border-top: 1px solid var(--line);
+}
+
+.support-free h3 {
+  margin-bottom: var(--space-1);
+}
+
 /* --- подвал --- */
 
 .foot {
@@ -884,7 +932,13 @@ ul.feed-links {
 
 @media (min-width: 760px) {
   .foot-grid {
-    grid-template-columns: minmax(0, 1.4fr) minmax(0, 1fr);
+    grid-template-columns: minmax(0, 1.3fr) minmax(0, 1fr);
+  }
+}
+
+@media (min-width: 1000px) {
+  .foot-grid {
+    grid-template-columns: minmax(0, 1.3fr) minmax(0, 1fr) minmax(0, 1fr);
   }
 }
 
@@ -894,6 +948,18 @@ ul.feed-links {
 
 .foot .small + .small {
   margin-top: var(--space-3);
+}
+
+.foot-support a {
+  font-weight: 600;
+}
+
+.foot-title {
+  margin-bottom: var(--space-2);
+  font-weight: 600;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+  color: var(--moss);
 }
 
 @media (prefers-reduced-motion: reduce) {
@@ -943,14 +1009,22 @@ ul.feed-links {
     align-items: center;
     min-height: 40px;
   }
+  .foot-support a {
+    display: inline-flex;
+    align-items: center;
+    min-height: 40px;
+  }
+}
+
+@media (max-width: 960px) {
+  .nav {
+    display: none;
+  }
 }
 
 @media (max-width: 760px) {
   .top .wrap {
     gap: var(--space-3);
-  }
-  .nav {
-    display: none;
   }
   .hero {
     padding-top: var(--space-6);

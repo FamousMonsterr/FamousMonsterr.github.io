@@ -1,0 +1,565 @@
+{
+ "schema": "famousmonsterr/studio/1",
+ "updated": "2026-12-19",
+ "name": "FamousMonsterr",
+ "title": {
+  "en": "FamousMonsterr - voice-over mods for games without voices",
+  "ru": "FamousMonsterr - озвучка игр, которые вышли без голосов"
+ },
+ "tagline": {
+  "en": "Fan voice-over for games that shipped without one. Russian first, then every language in parallel.",
+  "ru": "Фанатская озвучка игр, которые вышли без голосов. Сначала по-русски, потом все языки параллельно."
+ },
+ "description": {
+  "en": "Unofficial voice-over mods for PC games without official voice acting. Russian first, then other languages in parallel. Free, episode by episode.",
+  "ru": "Неофициальная озвучка игр для ПК без официальных голосов. Сначала русский, потом остальные языки параллельно. Бесплатно, эпизодами."
+ },
+ "disclosure": {
+  "en": "Unofficial fan projects, not affiliated with the developers or publishers of the games. All voices are synthesized; no real actor's voice is used or cloned. The mods contain no game files.",
+  "ru": "Неофициальные фанатские проекты, не связаны с создателями и издателями игр. Все голоса синтезированы, голоса актёров не используются и не клонируются. Моды не содержат файлов игры."
+ },
+ "url": "https://famousmonsterr.github.io/",
+ "logo": "https://famousmonsterr.github.io/assets/brand/avatar-512.png",
+ "site_languages": [
+  "en",
+  "ru"
+ ],
+ "language_policy": {
+  "en": "Fan voice-over for games that shipped without one. Russian first, then every language in parallel.",
+  "ru": "Фанатская озвучка игр, которые вышли без голосов. Сначала по-русски, потом все языки параллельно."
+ },
+ "links": [
+  {
+   "id": "github",
+   "label": {
+    "en": "GitHub",
+    "ru": "GitHub"
+   },
+   "url": "https://github.com/FamousMonsterr"
+  },
+  {
+   "id": "boosty",
+   "label": {
+    "en": "Boosty (support the voice-over)",
+    "ru": "Boosty (помочь озвучке)"
+   },
+   "url": "https://boosty.to/totsvoice"
+  },
+  {
+   "id": "youtube",
+   "label": {
+    "en": "YouTube (TotsVoice channel)",
+    "ru": "YouTube (канал TotsVoice)"
+   },
+   "url": "https://www.youtube.com/@totsvoice"
+  },
+  {
+   "id": "thunderstore",
+   "label": {
+    "en": "Thunderstore (studio team)",
+    "ru": "Thunderstore (команда студии)"
+   },
+   "url": "https://thunderstore.io/teams/FamousMonsterr/"
+  }
+ ],
+ "support": {
+  "url": "https://boosty.to/totsvoice",
+  "title": {
+   "en": "Support the voice-over",
+   "ru": "Поддержать озвучку"
+  },
+  "text": {
+   "en": "The studio lives on small donations. The money pays for new languages and the next games. For Tales of the Shire one language costs 10,000 roubles, and any amount helps. Boosty takes cards in US dollars and euros.",
+   "ru": "Студия живёт на небольшие донаты. Деньги идут на новые языки и на следующие игры. Озвучка Tales of the Shire на один язык стоит 10 000 рублей, помогает любая сумма. Boosty принимает карты в долларах и евро."
+  },
+  "short": {
+   "en": "FamousMonsterr collects small donations for voice-over work. Support it on Boosty.",
+   "ru": "FamousMonsterr собирает небольшие донаты на озвучку. Поддержать можно на Boosty."
+  }
+ },
+ "feeds": {
+  "all": "https://famousmonsterr.github.io/feed.xml",
+  "json": "https://famousmonsterr.github.io/feed.json",
+  "en": "https://famousmonsterr.github.io/feed-en.xml",
+  "ru": "https://famousmonsterr.github.io/feed-ru.xml"
+ },
+ "llms": {
+  "en": "https://famousmonsterr.github.io/llms.txt",
+  "ru": "https://famousmonsterr.github.io/ru/llms.txt",
+  "full": "https://famousmonsterr.github.io/llms-full.txt"
+ },
+ "sitemaps": "https://famousmonsterr.github.io/sitemap-index.xml",
+ "taxonomy": "https://famousmonsterr.github.io/tags.json",
+ "projects": [
+  {
+   "id": "totsvoice",
+   "project": "TotsVoice",
+   "name": {
+    "en": "Tales of the Shire",
+    "ru": "Tales of the Shire"
+   },
+   "title": {
+    "en": "Tales of the Shire",
+    "ru": "Tales of the Shire"
+   },
+   "game": "Tales of the Shire",
+   "status": "release-prep",
+   "status_label": {
+    "en": "Release in preparation",
+    "ru": "Готовится выпуск"
+   },
+   "note": {
+    "en": "Russian voice-over recorded in full, 11,261 lines. First release in preparation.",
+    "ru": "Русская озвучка записана полностью, 11 261 реплика. Готовится первый выпуск."
+   },
+   "languages": {
+    "en": "Site in 14 languages",
+    "ru": "Сайт на 14 языках"
+   },
+   "url": "https://famousmonsterr.github.io/totsvoice-site/",
+   "steam": null,
+   "wave": 0,
+   "order": 1
+  },
+  {
+   "id": "atvoice",
+   "project": null,
+   "name": {
+    "en": "Adventure Time: Pirates of the Enchiridion",
+    "ru": "Adventure Time: Pirates of the Enchiridion"
+   },
+   "title": {
+    "en": "Voice-over for Adventure Time: Pirates of the Enchiridion",
+    "ru": "Озвучка Adventure Time: Pirates of the Enchiridion"
+   },
+   "game": "Adventure Time: Pirates of the Enchiridion",
+   "status": "in-progress",
+   "status_label": {
+    "en": "In progress",
+    "ru": "В работе"
+   },
+   "note": {
+    "en": "Russian voice-over built and tested in the game. Release date to be announced.",
+    "ru": "Русская озвучка собрана и проверена в игре. Дата выпуска будет объявлена."
+   },
+   "languages": {
+    "en": "Russian first",
+    "ru": "Сначала русский"
+   },
+   "url": "https://famousmonsterr.github.io/atvoice-site/",
+   "steam": "https://store.steampowered.com/app/728240/",
+   "wave": 0,
+   "order": 2,
+   "site_repo": "https://github.com/FamousMonsterr/atvoice-site",
+   "modified": "2026-12-19",
+   "feeds": {
+    "all": "https://famousmonsterr.github.io/atvoice-site/feed.xml",
+    "json": "https://famousmonsterr.github.io/atvoice-site/feed.json",
+    "en": "https://famousmonsterr.github.io/atvoice-site/feed-en.xml",
+    "ru": "https://famousmonsterr.github.io/atvoice-site/feed-ru.xml"
+   },
+   "llms": {
+    "en": "https://famousmonsterr.github.io/atvoice-site/llms.txt",
+    "ru": "https://famousmonsterr.github.io/atvoice-site/ru/llms.txt",
+    "full": "https://famousmonsterr.github.io/atvoice-site/llms-full.txt"
+   },
+   "sitemap": "https://famousmonsterr.github.io/atvoice-site/sitemap.xml"
+  },
+  {
+   "id": "silksong",
+   "project": null,
+   "name": {
+    "en": "Hollow Knight: Silksong",
+    "ru": "Hollow Knight: Silksong"
+   },
+   "title": {
+    "en": "Voice-over for Hollow Knight: Silksong",
+    "ru": "Озвучка Hollow Knight: Silksong"
+   },
+   "game": "Hollow Knight: Silksong",
+   "status": "first",
+   "status_label": {
+    "en": "First in line",
+    "ru": "Первая в очереди"
+   },
+   "note": {
+    "en": "First new game in line. Market research done, nothing released yet.",
+    "ru": "Первая новая игра в очереди. Рынок изучен, пока ничего не выпущено."
+   },
+   "languages": {
+    "en": "10 official languages",
+    "ru": "10 официальных языков"
+   },
+   "url": "https://famousmonsterr.github.io/silksongvoice-site/",
+   "steam": "https://store.steampowered.com/app/1030300/Hollow_Knight_Silksong/",
+   "wave": 1,
+   "order": 3,
+   "site_repo": "https://github.com/FamousMonsterr/silksongvoice-site",
+   "modified": "2026-12-19",
+   "feeds": {
+    "all": "https://famousmonsterr.github.io/silksongvoice-site/feed.xml",
+    "json": "https://famousmonsterr.github.io/silksongvoice-site/feed.json",
+    "en": "https://famousmonsterr.github.io/silksongvoice-site/feed-en.xml",
+    "ru": "https://famousmonsterr.github.io/silksongvoice-site/feed-ru.xml"
+   },
+   "llms": {
+    "en": "https://famousmonsterr.github.io/silksongvoice-site/llms.txt",
+    "ru": "https://famousmonsterr.github.io/silksongvoice-site/ru/llms.txt",
+    "full": "https://famousmonsterr.github.io/silksongvoice-site/llms-full.txt"
+   },
+   "sitemap": "https://famousmonsterr.github.io/silksongvoice-site/sitemap.xml"
+  },
+  {
+   "id": "stardew",
+   "project": null,
+   "name": {
+    "en": "Stardew Valley",
+    "ru": "Stardew Valley"
+   },
+   "title": {
+    "en": "Voice-over for Stardew Valley",
+    "ru": "Озвучка Stardew Valley"
+   },
+   "game": "Stardew Valley",
+   "status": "wave1",
+   "status_label": {
+    "en": "Wave 1",
+    "ru": "Волна 1"
+   },
+   "note": {
+    "en": "Planned. The whole town, every season, starting in Russian.",
+    "ru": "В планах. Весь город во все времена года, начиная с русского."
+   },
+   "languages": {
+    "en": "12 official languages",
+    "ru": "12 официальных языков"
+   },
+   "url": "https://famousmonsterr.github.io/stardewvoice-site/",
+   "steam": "https://store.steampowered.com/app/413150/Stardew_Valley/",
+   "wave": 1,
+   "order": 4,
+   "site_repo": "https://github.com/FamousMonsterr/stardewvoice-site",
+   "modified": "2026-12-19",
+   "feeds": {
+    "all": "https://famousmonsterr.github.io/stardewvoice-site/feed.xml",
+    "json": "https://famousmonsterr.github.io/stardewvoice-site/feed.json",
+    "en": "https://famousmonsterr.github.io/stardewvoice-site/feed-en.xml",
+    "ru": "https://famousmonsterr.github.io/stardewvoice-site/feed-ru.xml"
+   },
+   "llms": {
+    "en": "https://famousmonsterr.github.io/stardewvoice-site/llms.txt",
+    "ru": "https://famousmonsterr.github.io/stardewvoice-site/ru/llms.txt",
+    "full": "https://famousmonsterr.github.io/stardewvoice-site/llms-full.txt"
+   },
+   "sitemap": "https://famousmonsterr.github.io/stardewvoice-site/sitemap.xml"
+  },
+  {
+   "id": "ddlc",
+   "project": null,
+   "name": {
+    "en": "Doki Doki Literature Club",
+    "ru": "Doki Doki Literature Club"
+   },
+   "title": {
+    "en": "Voice-over for Doki Doki Literature Club",
+    "ru": "Озвучка Doki Doki Literature Club"
+   },
+   "game": "Doki Doki Literature Club",
+   "status": "wave1",
+   "status_label": {
+    "en": "Wave 1",
+    "ru": "Волна 1"
+   },
+   "note": {
+    "en": "Planned. Four voices carry the whole story.",
+    "ru": "В планах. Четыре голоса держат всю историю."
+   },
+   "languages": {
+    "en": "12 languages in DDLC Plus",
+    "ru": "12 языков в DDLC Plus"
+   },
+   "url": "https://famousmonsterr.github.io/ddlcvoice-site/",
+   "steam": "https://store.steampowered.com/app/698780/Doki_Doki_Literature_Club/",
+   "wave": 1,
+   "order": 5,
+   "site_repo": "https://github.com/FamousMonsterr/ddlcvoice-site",
+   "modified": "2026-12-19",
+   "feeds": {
+    "all": "https://famousmonsterr.github.io/ddlcvoice-site/feed.xml",
+    "json": "https://famousmonsterr.github.io/ddlcvoice-site/feed.json",
+    "en": "https://famousmonsterr.github.io/ddlcvoice-site/feed-en.xml",
+    "ru": "https://famousmonsterr.github.io/ddlcvoice-site/feed-ru.xml"
+   },
+   "llms": {
+    "en": "https://famousmonsterr.github.io/ddlcvoice-site/llms.txt",
+    "ru": "https://famousmonsterr.github.io/ddlcvoice-site/ru/llms.txt",
+    "full": "https://famousmonsterr.github.io/ddlcvoice-site/llms-full.txt"
+   },
+   "sitemap": "https://famousmonsterr.github.io/ddlcvoice-site/sitemap.xml"
+  },
+  {
+   "id": "coralisland",
+   "project": null,
+   "name": {
+    "en": "Coral Island",
+    "ru": "Coral Island"
+   },
+   "title": {
+    "en": "Voice-over for Coral Island",
+    "ru": "Озвучка Coral Island"
+   },
+   "game": "Coral Island",
+   "status": "wave2",
+   "status_label": {
+    "en": "Wave 2",
+    "ru": "Волна 2"
+   },
+   "note": {
+    "en": "Planned. More than seventy neighbours and not one voice among them.",
+    "ru": "В планах. Больше семидесяти соседей и ни одного голоса среди них."
+   },
+   "languages": {
+    "en": "9 official languages",
+    "ru": "9 официальных языков"
+   },
+   "url": "https://famousmonsterr.github.io/coralislandvoice-site/",
+   "steam": "https://store.steampowered.com/app/1158160/Coral_Island/",
+   "wave": 2,
+   "order": 6,
+   "site_repo": "https://github.com/FamousMonsterr/coralislandvoice-site",
+   "modified": "2026-12-19",
+   "feeds": {
+    "all": "https://famousmonsterr.github.io/coralislandvoice-site/feed.xml",
+    "json": "https://famousmonsterr.github.io/coralislandvoice-site/feed.json",
+    "en": "https://famousmonsterr.github.io/coralislandvoice-site/feed-en.xml",
+    "ru": "https://famousmonsterr.github.io/coralislandvoice-site/feed-ru.xml"
+   },
+   "llms": {
+    "en": "https://famousmonsterr.github.io/coralislandvoice-site/llms.txt",
+    "ru": "https://famousmonsterr.github.io/coralislandvoice-site/ru/llms.txt",
+    "full": "https://famousmonsterr.github.io/coralislandvoice-site/llms-full.txt"
+   },
+   "sitemap": "https://famousmonsterr.github.io/coralislandvoice-site/sitemap.xml"
+  },
+  {
+   "id": "kenshi",
+   "project": null,
+   "name": {
+    "en": "Kenshi",
+    "ru": "Kenshi"
+   },
+   "title": {
+    "en": "Voice-over for Kenshi",
+    "ru": "Озвучка Kenshi"
+   },
+   "game": "Kenshi",
+   "status": "wave2",
+   "status_label": {
+    "en": "Wave 2",
+    "ru": "Волна 2"
+   },
+   "note": {
+    "en": "Planned. Squad banter on the road and talk in the bars.",
+    "ru": "В планах. Перепалки отряда в пути и разговоры в барах."
+   },
+   "languages": {
+    "en": "9 official languages",
+    "ru": "9 официальных языков"
+   },
+   "url": "https://famousmonsterr.github.io/kenshivoice-site/",
+   "steam": "https://store.steampowered.com/app/233860/Kenshi/",
+   "wave": 2,
+   "order": 7,
+   "site_repo": "https://github.com/FamousMonsterr/kenshivoice-site",
+   "modified": "2026-12-19",
+   "feeds": {
+    "all": "https://famousmonsterr.github.io/kenshivoice-site/feed.xml",
+    "json": "https://famousmonsterr.github.io/kenshivoice-site/feed.json",
+    "en": "https://famousmonsterr.github.io/kenshivoice-site/feed-en.xml",
+    "ru": "https://famousmonsterr.github.io/kenshivoice-site/feed-ru.xml"
+   },
+   "llms": {
+    "en": "https://famousmonsterr.github.io/kenshivoice-site/llms.txt",
+    "ru": "https://famousmonsterr.github.io/kenshivoice-site/ru/llms.txt",
+    "full": "https://famousmonsterr.github.io/kenshivoice-site/llms-full.txt"
+   },
+   "sitemap": "https://famousmonsterr.github.io/kenshivoice-site/sitemap.xml"
+  },
+  {
+   "id": "undertale",
+   "project": null,
+   "name": {
+    "en": "Undertale",
+    "ru": "Undertale"
+   },
+   "title": {
+    "en": "Voice-over for Undertale",
+    "ru": "Озвучка Undertale"
+   },
+   "game": "Undertale",
+   "status": "wave2",
+   "status_label": {
+    "en": "Wave 2",
+    "ru": "Волна 2"
+   },
+   "note": {
+    "en": "Planned. Text and 8-bit beeps today; voices later.",
+    "ru": "В планах. Сейчас текст и 8-битные пищалки, голоса потом."
+   },
+   "languages": {
+    "en": "2 official languages",
+    "ru": "2 официальных языка"
+   },
+   "url": "https://famousmonsterr.github.io/undertalevoice-site/",
+   "steam": "https://store.steampowered.com/app/391540/Undertale/",
+   "wave": 2,
+   "order": 8,
+   "site_repo": "https://github.com/FamousMonsterr/undertalevoice-site",
+   "modified": "2026-12-19",
+   "feeds": {
+    "all": "https://famousmonsterr.github.io/undertalevoice-site/feed.xml",
+    "json": "https://famousmonsterr.github.io/undertalevoice-site/feed.json",
+    "en": "https://famousmonsterr.github.io/undertalevoice-site/feed-en.xml",
+    "ru": "https://famousmonsterr.github.io/undertalevoice-site/feed-ru.xml"
+   },
+   "llms": {
+    "en": "https://famousmonsterr.github.io/undertalevoice-site/llms.txt",
+    "ru": "https://famousmonsterr.github.io/undertalevoice-site/ru/llms.txt",
+    "full": "https://famousmonsterr.github.io/undertalevoice-site/llms-full.txt"
+   },
+   "sitemap": "https://famousmonsterr.github.io/undertalevoice-site/sitemap.xml"
+  },
+  {
+   "id": "deltarune",
+   "project": null,
+   "name": {
+    "en": "DELTARUNE",
+    "ru": "DELTARUNE"
+   },
+   "title": {
+    "en": "Voice-over for DELTARUNE",
+    "ru": "Озвучка DELTARUNE"
+   },
+   "game": "DELTARUNE",
+   "status": "wave2",
+   "status_label": {
+    "en": "Wave 2",
+    "ru": "Волна 2"
+   },
+   "note": {
+    "en": "Planned. It grows chapter by chapter, and so will the voice pack.",
+    "ru": "В планах. Игра растёт по главам, пакет голосов будет расти вместе с ней."
+   },
+   "languages": {
+    "en": "2 official languages",
+    "ru": "2 официальных языка"
+   },
+   "url": "https://famousmonsterr.github.io/deltarunevoice-site/",
+   "steam": "https://store.steampowered.com/app/1671210/DELTARUNE/",
+   "wave": 2,
+   "order": 9,
+   "site_repo": "https://github.com/FamousMonsterr/deltarunevoice-site",
+   "modified": "2026-12-19",
+   "feeds": {
+    "all": "https://famousmonsterr.github.io/deltarunevoice-site/feed.xml",
+    "json": "https://famousmonsterr.github.io/deltarunevoice-site/feed.json",
+    "en": "https://famousmonsterr.github.io/deltarunevoice-site/feed-en.xml",
+    "ru": "https://famousmonsterr.github.io/deltarunevoice-site/feed-ru.xml"
+   },
+   "llms": {
+    "en": "https://famousmonsterr.github.io/deltarunevoice-site/llms.txt",
+    "ru": "https://famousmonsterr.github.io/deltarunevoice-site/ru/llms.txt",
+    "full": "https://famousmonsterr.github.io/deltarunevoice-site/llms-full.txt"
+   },
+   "sitemap": "https://famousmonsterr.github.io/deltarunevoice-site/sitemap.xml"
+  },
+  {
+   "id": "ck3",
+   "project": null,
+   "name": {
+    "en": "Crusader Kings III",
+    "ru": "Crusader Kings III"
+   },
+   "title": {
+    "en": "Voice-over for Crusader Kings III",
+    "ru": "Озвучка Crusader Kings III"
+   },
+   "game": "Crusader Kings III",
+   "status": "wave2",
+   "status_label": {
+    "en": "Wave 2",
+    "ru": "Волна 2"
+   },
+   "note": {
+    "en": "Planned. Thousands of event windows, all of them silent.",
+    "ru": "В планах. Тысячи окон событий, и все молчат."
+   },
+   "languages": {
+    "en": "8 official languages",
+    "ru": "8 официальных языков"
+   },
+   "url": "https://famousmonsterr.github.io/ck3voice-site/",
+   "steam": "https://store.steampowered.com/app/1158310/Crusader_Kings_III/",
+   "wave": 2,
+   "order": 10,
+   "site_repo": "https://github.com/FamousMonsterr/ck3voice-site",
+   "modified": "2026-12-19",
+   "feeds": {
+    "all": "https://famousmonsterr.github.io/ck3voice-site/feed.xml",
+    "json": "https://famousmonsterr.github.io/ck3voice-site/feed.json",
+    "en": "https://famousmonsterr.github.io/ck3voice-site/feed-en.xml",
+    "ru": "https://famousmonsterr.github.io/ck3voice-site/feed-ru.xml"
+   },
+   "llms": {
+    "en": "https://famousmonsterr.github.io/ck3voice-site/llms.txt",
+    "ru": "https://famousmonsterr.github.io/ck3voice-site/ru/llms.txt",
+    "full": "https://famousmonsterr.github.io/ck3voice-site/llms-full.txt"
+   },
+   "sitemap": "https://famousmonsterr.github.io/ck3voice-site/sitemap.xml"
+  },
+  {
+   "id": "rimworld",
+   "project": null,
+   "name": {
+    "en": "RimWorld",
+    "ru": "RimWorld"
+   },
+   "title": {
+    "en": "Voice-over for RimWorld",
+    "ru": "Озвучка RimWorld"
+   },
+   "game": "RimWorld",
+   "status": "wave2",
+   "status_label": {
+    "en": "Wave 2",
+    "ru": "Волна 2"
+   },
+   "note": {
+    "en": "Planned. A storyteller that actually tells.",
+    "ru": "В планах. Рассказчик, который и правда рассказывает."
+   },
+   "languages": {
+    "en": "30+ official languages",
+    "ru": "Больше 30 официальных языков"
+   },
+   "url": "https://famousmonsterr.github.io/rimworldvoice-site/",
+   "steam": "https://store.steampowered.com/app/294100/RimWorld/",
+   "wave": 2,
+   "order": 11,
+   "site_repo": "https://github.com/FamousMonsterr/rimworldvoice-site",
+   "modified": "2026-12-19",
+   "feeds": {
+    "all": "https://famousmonsterr.github.io/rimworldvoice-site/feed.xml",
+    "json": "https://famousmonsterr.github.io/rimworldvoice-site/feed.json",
+    "en": "https://famousmonsterr.github.io/rimworldvoice-site/feed-en.xml",
+    "ru": "https://famousmonsterr.github.io/rimworldvoice-site/feed-ru.xml"
+   },
+   "llms": {
+    "en": "https://famousmonsterr.github.io/rimworldvoice-site/llms.txt",
+    "ru": "https://famousmonsterr.github.io/rimworldvoice-site/ru/llms.txt",
+    "full": "https://famousmonsterr.github.io/rimworldvoice-site/llms-full.txt"
+   },
+   "sitemap": "https://famousmonsterr.github.io/rimworldvoice-site/sitemap.xml"
+  }
+ ]
+}

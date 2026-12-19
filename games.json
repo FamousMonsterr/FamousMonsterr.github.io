@@ -12,8 +12,8 @@
   },
   {
    "label": {
-    "en": "Boosty (TotsVoice blog)",
-    "ru": "Boosty (блог TotsVoice)"
+    "en": "Boosty (support the voice-over)",
+    "ru": "Boosty (помочь озвучке)"
    },
    "url": "https://boosty.to/totsvoice"
   },
@@ -23,6 +23,13 @@
     "ru": "YouTube (канал TotsVoice)"
    },
    "url": "https://www.youtube.com/@totsvoice"
+  },
+  {
+   "label": {
+    "en": "Thunderstore (studio team)",
+    "ru": "Thunderstore (команда студии)"
+   },
+   "url": "https://thunderstore.io/teams/FamousMonsterr/"
   }
  ],
  "games": [
