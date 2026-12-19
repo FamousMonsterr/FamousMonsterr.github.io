@@ -76,6 +76,14 @@
     "ru": "Zone of Games (профиль на форуме)"
    },
    "url": "https://forum.zoneofgames.ru/profile/1502491-famousmonsterr/"
+  },
+  {
+   "id": "bluesky",
+   "label": {
+    "en": "Bluesky",
+    "ru": "Bluesky"
+   },
+   "url": "https://bsky.app/profile/famousmonsterr.bsky.social"
   }
  ],
  "support": {
