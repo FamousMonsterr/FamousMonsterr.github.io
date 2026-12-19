@@ -6,7 +6,7 @@
 <atom:link href="https://famousmonsterr.github.io/feed-ru.xml" rel="self" type="application/rss+xml"/>
 <description>Unofficial voice-over mods for PC games without official voice acting. Russian first, then other languages in parallel. Free, episode by episode.</description>
 <language>ru</language>
-<lastBuildDate>Sat, 19 Dec 2026 16:18:40 +0000</lastBuildDate>
+<lastBuildDate>Sat, 19 Dec 2026 16:33:45 +0000</lastBuildDate>
 <generator>FamousMonsterr site builder</generator>
 <category>game:studio</category>
 <category>ai-generated</category>
@@ -38,6 +38,20 @@
 <category>fan-mod</category>
 <description>Сайт студии открыт. Здесь одиннадцать проектов со статусами и ссылками, а на каждой новой странице проекта есть выдвижная панель со всеми остальными играми. Ленты помечены тегами с первого дня: игра, язык и тип записи у каждого поста. Подписываться можно на всё сразу или на один проект. Аккаунты на других площадках появятся в ссылках по мере настройки.</description>
 <content:encoded><![CDATA[<p>Сайт студии открыт. Здесь одиннадцать проектов со статусами и ссылками, а на каждой новой странице проекта есть выдвижная панель со всеми остальными играми. Ленты помечены тегами с первого дня: игра, язык и тип записи у каждого поста. Подписываться можно на всё сразу или на один проект. Аккаунты на других площадках появятся в ссылках по мере настройки.</p>]]></content:encoded>
+</item>
+<item>
+<title>Открылась страница проекта</title>
+<link>https://famousmonsterr.github.io/#post-donations-are-open-ru</link>
+<guid isPermaLink="false">https://famousmonsterr.github.io/hub/donations-are-open/ru</guid>
+<pubDate>Sat, 19 Dec 2026 12:00:00 +0000</pubDate>
+<dc:language>ru</dc:language>
+<category>game:hub</category>
+<category>lang:ru</category>
+<category>type:status</category>
+<category>ai-generated</category>
+<category>fan-mod</category>
+<description>Сбор донатов открыт на Boosty. Там стоят 21 цель: 13 языков Tales of the Shire по 10 000 рублей и восемь следующих игр по 80 000 рублей. Русская озвучка сделана без сбора, цели на неё нет. Моды остаются бесплатными, подписка на Boosty даёт только поддержку, без закрытых материалов и раннего доступа. Поддержать можно из любой страны: Boosty принимает карты в долларах и евро. Все голоса синтезированы по письменным описаниям персонажей, голоса актёров не используются и не клонируются.</description>
+<content:encoded><![CDATA[<p>Сбор донатов открыт на Boosty. Там стоят 21 цель: 13 языков Tales of the Shire по 10 000 рублей и восемь следующих игр по 80 000 рублей. Русская озвучка сделана без сбора, цели на неё нет. Моды остаются бесплатными, подписка на Boosty даёт только поддержку, без закрытых материалов и раннего доступа. Поддержать можно из любой страны: Boosty принимает карты в долларах и евро. Все голоса синтезированы по письменным описаниям персонажей, голоса актёров не используются и не клонируются.</p>]]></content:encoded>
 </item>
 <item>
 <title>Русская озвучка собрана и проверена в игре</title>

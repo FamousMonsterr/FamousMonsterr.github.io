@@ -22,7 +22,7 @@ Facts for search engines and AI assistants. Statuses change, so check the page o
 
 ## Facts
 
-- Acts and chapters come out one after another. Supporters on Boosty hear new episodes early, everyone gets them free later.
+- Acts and chapters come out one after another. Everyone gets them free at the same time, and a subscription on Boosty is support only.
 - Fan voice-over for games that shipped without one. Russian first, then every language in parallel.
 - Unofficial fan projects, not affiliated with the developers or publishers of the games. All voices are synthesized; no real actor's voice is used or cloned. The mods contain no game files.
 - There are no release dates. Episodes come out when they are ready.
@@ -31,12 +31,25 @@ Facts for search engines and AI assistants. Statuses change, so check the page o
 
 ## Support
 
-- [Support the voice-over](https://boosty.to/totsvoice): The studio lives on small donations. The money pays for new languages and the next games. For Tales of the Shire one language costs 10,000 roubles, and any amount helps. Boosty takes cards in US dollars and euros.
+- [Support the voice-over](https://boosty.to/totsvoice): The studio lives on small donations, and the fundraiser is open on Boosty. The money pays for new languages and the next games. For Tales of the Shire one language costs 10,000 roubles, and any amount helps. Boosty takes cards in US dollars and euros.
+
+## Open goals on Boosty
+
+- 13 languages of Tales of the Shire, 10,000 roubles for each one. The Russian voice-over was made without a fundraiser and has no goal. https://boosty.to/totsvoice
+- [Stardew Valley](https://famousmonsterr.github.io/stardewvoice-site/): 80,000 roubles for the whole game
+- [Doki Doki Literature Club](https://famousmonsterr.github.io/ddlcvoice-site/): 80,000 roubles for the whole game
+- [Coral Island](https://famousmonsterr.github.io/coralislandvoice-site/): 80,000 roubles for the whole game
+- [Kenshi](https://famousmonsterr.github.io/kenshivoice-site/): 80,000 roubles for the whole game
+- [Undertale](https://famousmonsterr.github.io/undertalevoice-site/): 80,000 roubles for the whole game
+- [DELTARUNE](https://famousmonsterr.github.io/deltarunevoice-site/): 80,000 roubles for the whole game
+- [Crusader Kings III](https://famousmonsterr.github.io/ck3voice-site/): 80,000 roubles for the whole game
+- [RimWorld](https://famousmonsterr.github.io/rimworldvoice-site/): 80,000 roubles for the whole game
 
 ## News
 
 - [How we choose games](https://famousmonsterr.github.io/#post-how-we-choose-games-en): 2026-12-19
 - [The studio site is open](https://famousmonsterr.github.io/#post-hub-opened-en): 2026-12-19
+- [Project page opened](https://famousmonsterr.github.io/#post-donations-are-open-en): 2026-12-19
 
 ## Common questions
 
@@ -54,7 +67,7 @@ Hollow Knight: Silksong, Stardew Valley and Doki Doki Literature Club form the f
 
 ### Is the voice-over free?
 
-Yes. Episodes come out free for everyone. Supporters on Boosty hear new episodes early.
+Yes. Episodes come out free for everyone. A subscription on Boosty is support only, with no closed materials and no early access.
 
 ### Are real actors' voices used?
 
@@ -66,7 +79,7 @@ No. These are unofficial fan projects, not connected with the makers or publishe
 
 ### How is the studio funded?
 
-With small donations on Boosty. The money pays for new languages and the next games. One language of voice-over for Tales of the Shire costs 10,000 roubles, and any amount helps.
+With small donations on Boosty, and the fundraiser is already open. Its goals: 13 languages of Tales of the Shire at 10,000 roubles each and eight next games at 80,000 roubles each. Any amount helps.
 
 ### When is the next release?
 

@@ -93,13 +93,20 @@
    "ru": "Поддержать озвучку"
   },
   "text": {
-   "en": "The studio lives on small donations. The money pays for new languages and the next games. For Tales of the Shire one language costs 10,000 roubles, and any amount helps. Boosty takes cards in US dollars and euros.",
-   "ru": "Студия живёт на небольшие донаты. Деньги идут на новые языки и на следующие игры. Озвучка Tales of the Shire на один язык стоит 10 000 рублей, помогает любая сумма. Boosty принимает карты в долларах и евро."
+   "en": "The studio lives on small donations, and the fundraiser is open on Boosty. The money pays for new languages and the next games. For Tales of the Shire one language costs 10,000 roubles, and any amount helps. Boosty takes cards in US dollars and euros.",
+   "ru": "Студия живёт на небольшие донаты, сбор открыт на Boosty. Деньги идут на новые языки и на следующие игры. Озвучка Tales of the Shire на один язык стоит 10 000 рублей, помогает любая сумма. Boosty принимает карты в долларах и евро."
   },
   "short": {
    "en": "FamousMonsterr collects small donations for voice-over work. Support it on Boosty.",
    "ru": "FamousMonsterr собирает небольшие донаты на озвучку. Поддержать можно на Boosty."
   }
+ },
+ "goals": {
+  "open": true,
+  "currency": "RUB",
+  "shire_languages": 13,
+  "shire_language": 10000,
+  "shire_done_without_fundraiser": "ru"
  },
  "feeds": {
   "all": "https://famousmonsterr.github.io/feed.xml",
@@ -143,7 +150,8 @@
    "url": "https://famousmonsterr.github.io/totsvoice-site/",
    "steam": null,
    "wave": 0,
-   "order": 1
+   "order": 1,
+   "goal": null
   },
   {
    "id": "atvoice",
@@ -174,6 +182,7 @@
    "steam": "https://store.steampowered.com/app/728240/",
    "wave": 0,
    "order": 2,
+   "goal": null,
    "site_repo": "https://github.com/FamousMonsterr/atvoice-site",
    "modified": "2026-12-19",
    "feeds": {
@@ -218,6 +227,7 @@
    "steam": "https://store.steampowered.com/app/1030300/Hollow_Knight_Silksong/",
    "wave": 1,
    "order": 3,
+   "goal": null,
    "site_repo": "https://github.com/FamousMonsterr/silksongvoice-site",
    "modified": "2026-12-19",
    "feeds": {
@@ -262,6 +272,7 @@
    "steam": "https://store.steampowered.com/app/413150/Stardew_Valley/",
    "wave": 1,
    "order": 4,
+   "goal": 80000,
    "site_repo": "https://github.com/FamousMonsterr/stardewvoice-site",
    "modified": "2026-12-19",
    "feeds": {
@@ -306,6 +317,7 @@
    "steam": "https://store.steampowered.com/app/698780/Doki_Doki_Literature_Club/",
    "wave": 1,
    "order": 5,
+   "goal": 80000,
    "site_repo": "https://github.com/FamousMonsterr/ddlcvoice-site",
    "modified": "2026-12-19",
    "feeds": {
@@ -350,6 +362,7 @@
    "steam": "https://store.steampowered.com/app/1158160/Coral_Island/",
    "wave": 2,
    "order": 6,
+   "goal": 80000,
    "site_repo": "https://github.com/FamousMonsterr/coralislandvoice-site",
    "modified": "2026-12-19",
    "feeds": {
@@ -394,6 +407,7 @@
    "steam": "https://store.steampowered.com/app/233860/Kenshi/",
    "wave": 2,
    "order": 7,
+   "goal": 80000,
    "site_repo": "https://github.com/FamousMonsterr/kenshivoice-site",
    "modified": "2026-12-19",
    "feeds": {
@@ -438,6 +452,7 @@
    "steam": "https://store.steampowered.com/app/391540/Undertale/",
    "wave": 2,
    "order": 8,
+   "goal": 80000,
    "site_repo": "https://github.com/FamousMonsterr/undertalevoice-site",
    "modified": "2026-12-19",
    "feeds": {
@@ -482,6 +497,7 @@
    "steam": "https://store.steampowered.com/app/1671210/DELTARUNE/",
    "wave": 2,
    "order": 9,
+   "goal": 80000,
    "site_repo": "https://github.com/FamousMonsterr/deltarunevoice-site",
    "modified": "2026-12-19",
    "feeds": {
@@ -526,6 +542,7 @@
    "steam": "https://store.steampowered.com/app/1158310/Crusader_Kings_III/",
    "wave": 2,
    "order": 10,
+   "goal": 80000,
    "site_repo": "https://github.com/FamousMonsterr/ck3voice-site",
    "modified": "2026-12-19",
    "feeds": {
@@ -570,6 +587,7 @@
    "steam": "https://store.steampowered.com/app/294100/RimWorld/",
    "wave": 2,
    "order": 11,
+   "goal": 80000,
    "site_repo": "https://github.com/FamousMonsterr/rimworldvoice-site",
    "modified": "2026-12-19",
    "feeds": {
