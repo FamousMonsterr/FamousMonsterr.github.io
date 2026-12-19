@@ -6,11 +6,25 @@
 <atom:link href="https://famousmonsterr.github.io/feed-en.xml" rel="self" type="application/rss+xml"/>
 <description>Unofficial voice-over mods for PC games without official voice acting. Russian first, then other languages in parallel. Free, episode by episode.</description>
 <language>en</language>
-<lastBuildDate>Sat, 19 Dec 2026 12:58:35 +0000</lastBuildDate>
+<lastBuildDate>Sat, 19 Dec 2026 13:07:18 +0000</lastBuildDate>
 <generator>FamousMonsterr site builder</generator>
 <category>game:studio</category>
 <category>ai-generated</category>
 <category>fan-mod</category>
+<item>
+<title>How we choose games</title>
+<link>https://famousmonsterr.github.io/#post-how-we-choose-games-en</link>
+<guid isPermaLink="false">https://famousmonsterr.github.io/hub/how-we-choose-games/en</guid>
+<pubDate>Sat, 19 Dec 2026 12:00:00 +0000</pubDate>
+<dc:language>en</dc:language>
+<category>game:hub</category>
+<category>lang:en</category>
+<category>type:status</category>
+<category>ai-generated</category>
+<category>fan-mod</category>
+<description>The studio voices PC games whose characters speak only in subtitles. That is the first and hardest filter. A game with official voice acting is out, whoever made it. Three more checks follow. If a complete fan voice-over already exists in some language, we step aside. A mod must carry voices without risking a ban or breaking multiplayer. And there has to be a way to attach sound to a line without shipping game files. On 19 December 2026 the queue holds eleven projects. Tales of the Shire and Adventure Time come first, with a Russian voice-over already recorded. Hollow Knight: Silksong, Stardew Valley and Doki Doki Literature Club form the first wave of new games. Coral Island, Kenshi, Undertale, Deltarune, Crusader Kings III and RimWorld wait in the second wave. Russian always comes first. The other languages follow in parallel, each voiced from the original English text and checked by native speakers. Every voice is synthesized. No actor&amp;#x27;s voice is used or cloned, and every project is unofficial and unconnected to the makers of the game.</description>
+<content:encoded><![CDATA[<p>The studio voices PC games whose characters speak only in subtitles. That is the first and hardest filter. A game with official voice acting is out, whoever made it. Three more checks follow. If a complete fan voice-over already exists in some language, we step aside. A mod must carry voices without risking a ban or breaking multiplayer. And there has to be a way to attach sound to a line without shipping game files. On 19 December 2026 the queue holds eleven projects. Tales of the Shire and Adventure Time come first, with a Russian voice-over already recorded. Hollow Knight: Silksong, Stardew Valley and Doki Doki Literature Club form the first wave of new games. Coral Island, Kenshi, Undertale, Deltarune, Crusader Kings III and RimWorld wait in the second wave. Russian always comes first. The other languages follow in parallel, each voiced from the original English text and checked by native speakers. Every voice is synthesized. No actor&#x27;s voice is used or cloned, and every project is unofficial and unconnected to the makers of the game.</p>]]></content:encoded>
+</item>
 <item>
 <title>The studio site is open</title>
 <link>https://famousmonsterr.github.io/#post-hub-opened-en</link>
@@ -24,6 +38,20 @@
 <category>fan-mod</category>
 <description>The studio site is open. It lists eleven projects with their status and links, and every new project page has a sliding panel with all the other games. The feeds are tagged from day one: game, language and post type on every item. Subscribe to everything or to a single project. Accounts on other platforms will appear in the links as they are set up.</description>
 <content:encoded><![CDATA[<p>The studio site is open. It lists eleven projects with their status and links, and every new project page has a sliding panel with all the other games. The feeds are tagged from day one: game, language and post type on every item. Subscribe to everything or to a single project. Accounts on other platforms will appear in the links as they are set up.</p>]]></content:encoded>
+</item>
+<item>
+<title>The Russian voice-over is built and tested</title>
+<link>https://famousmonsterr.github.io/#post-russian-pack-tested-en</link>
+<guid isPermaLink="false">https://famousmonsterr.github.io/atvoice/russian-pack-tested/en</guid>
+<pubDate>Sat, 19 Dec 2026 12:00:00 +0000</pubDate>
+<dc:language>en</dc:language>
+<category>game:atvoice</category>
+<category>lang:en</category>
+<category>type:progress</category>
+<category>ai-generated</category>
+<category>fan-mod</category>
+<description>The Russian pack for Adventure Time: Pirates of the Enchiridion is assembled and checked in the game. More than 2,000 lines are voiced, just under two hours of speech, and five sea shanties are sung by the characters themselves. Tutorial hints and interrogation lines are read aloud as well. Russian appears in the game&amp;#x27;s language menu next to the official languages. The original text and audio stay where they were: the mod adds a language and removes nothing. All voices in the pack are synthesized. No actor&amp;#x27;s voice is used or cloned. The mod is unofficial, it has no connection to the makers or publishers of the game, and it contains no game files. The public release date is not set yet. It will be announced on this page and in the feed before anywhere else. Other languages come after the Russian release.</description>
+<content:encoded><![CDATA[<p>The Russian pack for Adventure Time: Pirates of the Enchiridion is assembled and checked in the game. More than 2,000 lines are voiced, just under two hours of speech, and five sea shanties are sung by the characters themselves. Tutorial hints and interrogation lines are read aloud as well. Russian appears in the game&#x27;s language menu next to the official languages. The original text and audio stay where they were: the mod adds a language and removes nothing. All voices in the pack are synthesized. No actor&#x27;s voice is used or cloned. The mod is unofficial, it has no connection to the makers or publishers of the game, and it contains no game files. The public release date is not set yet. It will be announced on this page and in the feed before anywhere else. Other languages come after the Russian release.</p>]]></content:encoded>
 </item>
 <item>
 <title>Project page opened</title>
@@ -40,6 +68,20 @@
 <content:encoded><![CDATA[<p>This page collects everything about the project: where it stands, what is planned, and news as they come. Nothing is released for the game yet. Every post lands in the RSS feed with tags for the game, the language and the type of post, so a reader can follow one game, one language or everything at once. The list of games slides out from the right edge of the page.</p>]]></content:encoded>
 </item>
 <item>
+<title>What we know about Silksong</title>
+<link>https://famousmonsterr.github.io/#post-what-we-know-en</link>
+<guid isPermaLink="false">https://famousmonsterr.github.io/silksong/what-we-know/en</guid>
+<pubDate>Sat, 19 Dec 2026 12:00:00 +0000</pubDate>
+<dc:language>en</dc:language>
+<category>game:silksong</category>
+<category>lang:en</category>
+<category>type:status</category>
+<category>ai-generated</category>
+<category>fan-mod</category>
+<description>Hornet and the bugs of Pharloom speak only in subtitles. The game has short invented &amp;quot;bug&amp;quot; sounds in places, but no coherent speech, and no fan voice mod exists in any language, not even English. The game ships with ten official text languages, Russian among them. The texts are already there, so a voice-over in each of them is a matter of recording, not of translation from scratch. It is a single-player game without anti-cheat, and mods load through BepInEx, a route the community knows well. The plan for this project is described on the page above. Russian comes first, then the other languages in parallel. Nothing is released yet. News will come through the diary and the feed.</description>
+<content:encoded><![CDATA[<p>Hornet and the bugs of Pharloom speak only in subtitles. The game has short invented &quot;bug&quot; sounds in places, but no coherent speech, and no fan voice mod exists in any language, not even English. The game ships with ten official text languages, Russian among them. The texts are already there, so a voice-over in each of them is a matter of recording, not of translation from scratch. It is a single-player game without anti-cheat, and mods load through BepInEx, a route the community knows well. The plan for this project is described on the page above. Russian comes first, then the other languages in parallel. Nothing is released yet. News will come through the diary and the feed.</p>]]></content:encoded>
+</item>
+<item>
 <title>Project page opened</title>
 <link>https://famousmonsterr.github.io/#post-page-opened-en</link>
 <guid isPermaLink="false">https://famousmonsterr.github.io/silksong/page-opened/en</guid>
@@ -52,6 +94,20 @@
 <category>fan-mod</category>
 <description>This page collects everything about the project: where it stands, what is planned, and news as they come. Nothing is released for the game yet. Every post lands in the RSS feed with tags for the game, the language and the type of post, so a reader can follow one game, one language or everything at once. The list of games slides out from the right edge of the page.</description>
 <content:encoded><![CDATA[<p>This page collects everything about the project: where it stands, what is planned, and news as they come. Nothing is released for the game yet. Every post lands in the RSS feed with tags for the game, the language and the type of post, so a reader can follow one game, one language or everything at once. The list of games slides out from the right edge of the page.</p>]]></content:encoded>
+</item>
+<item>
+<title>What we know about Stardew Valley</title>
+<link>https://famousmonsterr.github.io/#post-what-we-know-en</link>
+<guid isPermaLink="false">https://famousmonsterr.github.io/stardew/what-we-know/en</guid>
+<pubDate>Sat, 19 Dec 2026 12:00:00 +0000</pubDate>
+<dc:language>en</dc:language>
+<category>game:stardew</category>
+<category>lang:en</category>
+<category>type:status</category>
+<category>ai-generated</category>
+<category>fan-mod</category>
+<description>The valley is silent. Thousands of lines from the townsfolk, cutscenes, letters and festivals exist only as text, in twelve official languages, Russian among them. An English mod, Stardew Voices, is recorded by live actors, but it covers only the twelve characters you can marry. Its authors turned the mod into an open framework that accepts content packs in all twelve languages. Nobody has voiced the whole town in any language. Mods are officially supported: the game takes them through SMAPI, and there is no anti-cheat. An audio mod stays on the player&amp;#x27;s own machine and does not break co-op. That puts the valley in the first wave of new projects. The audience is large and steady, the texts are already translated, and the entry threshold is low.</description>
+<content:encoded><![CDATA[<p>The valley is silent. Thousands of lines from the townsfolk, cutscenes, letters and festivals exist only as text, in twelve official languages, Russian among them. An English mod, Stardew Voices, is recorded by live actors, but it covers only the twelve characters you can marry. Its authors turned the mod into an open framework that accepts content packs in all twelve languages. Nobody has voiced the whole town in any language. Mods are officially supported: the game takes them through SMAPI, and there is no anti-cheat. An audio mod stays on the player&#x27;s own machine and does not break co-op. That puts the valley in the first wave of new projects. The audience is large and steady, the texts are already translated, and the entry threshold is low.</p>]]></content:encoded>
 </item>
 <item>
 <title>Project page opened</title>
@@ -68,6 +124,20 @@
 <content:encoded><![CDATA[<p>This page collects everything about the project: where it stands, what is planned, and news as they come. Nothing is released for the game yet. Every post lands in the RSS feed with tags for the game, the language and the type of post, so a reader can follow one game, one language or everything at once. The list of games slides out from the right edge of the page.</p>]]></content:encoded>
 </item>
 <item>
+<title>What we know about Doki Doki Literature Club</title>
+<link>https://famousmonsterr.github.io/#post-what-we-know-en</link>
+<guid isPermaLink="false">https://famousmonsterr.github.io/ddlc/what-we-know/en</guid>
+<pubDate>Sat, 19 Dec 2026 12:00:00 +0000</pubDate>
+<dc:language>en</dc:language>
+<category>game:ddlc</category>
+<category>lang:en</category>
+<category>type:status</category>
+<category>ai-generated</category>
+<category>fan-mod</category>
+<description>Four girls, their poems and every line of dialogue exist only as text. In the free original the only voiced moment is one line and the final song in the credits. Fans have recorded many voiced playthroughs for YouTube, in English and in Russian among others, but there is no single voice mod that covers the whole game inside the game itself. The free version exists only with an English text and is built on Ren&amp;#x27;Py, an engine with built-in voice support. DDLC Plus has twelve official languages and runs on Unity. The cast is small, four key voices, and the text is moderate in length, which makes this game one of the simplest to voice and one of the most widely known. Team Salvato, the authors of the game, have their own rules for fan works. Whether a voice-over can be released is decided by those rules, so nothing comes out before that is settled.</description>
+<content:encoded><![CDATA[<p>Four girls, their poems and every line of dialogue exist only as text. In the free original the only voiced moment is one line and the final song in the credits. Fans have recorded many voiced playthroughs for YouTube, in English and in Russian among others, but there is no single voice mod that covers the whole game inside the game itself. The free version exists only with an English text and is built on Ren&#x27;Py, an engine with built-in voice support. DDLC Plus has twelve official languages and runs on Unity. The cast is small, four key voices, and the text is moderate in length, which makes this game one of the simplest to voice and one of the most widely known. Team Salvato, the authors of the game, have their own rules for fan works. Whether a voice-over can be released is decided by those rules, so nothing comes out before that is settled.</p>]]></content:encoded>
+</item>
+<item>
 <title>Project page opened</title>
 <link>https://famousmonsterr.github.io/#post-page-opened-en</link>
 <guid isPermaLink="false">https://famousmonsterr.github.io/ddlc/page-opened/en</guid>
@@ -80,6 +150,20 @@
 <category>fan-mod</category>
 <description>This page collects everything about the project: where it stands, what is planned, and news as they come. Nothing is released for the game yet. Every post lands in the RSS feed with tags for the game, the language and the type of post, so a reader can follow one game, one language or everything at once. The list of games slides out from the right edge of the page.</description>
 <content:encoded><![CDATA[<p>This page collects everything about the project: where it stands, what is planned, and news as they come. Nothing is released for the game yet. Every post lands in the RSS feed with tags for the game, the language and the type of post, so a reader can follow one game, one language or everything at once. The list of games slides out from the right edge of the page.</p>]]></content:encoded>
+</item>
+<item>
+<title>What we know about Coral Island</title>
+<link>https://famousmonsterr.github.io/#post-what-we-know-en</link>
+<guid isPermaLink="false">https://famousmonsterr.github.io/coralisland/what-we-know/en</guid>
+<pubDate>Sat, 19 Dec 2026 12:00:00 +0000</pubDate>
+<dc:language>en</dc:language>
+<category>game:coralisland</category>
+<category>lang:en</category>
+<category>type:status</category>
+<category>ai-generated</category>
+<category>fan-mod</category>
+<description>More than seventy islanders talk only in subtitles. A short interjection sounds at the start of a line, and that is all. There are no voice mods in any language yet. The text is translated into nine official languages, among them English, German, Spanish, French, Portuguese, Indonesian, Japanese, Korean and Chinese. There is no official Russian, so the Russian version would start with a translation. It is a single-player game, with co-op and no anti-cheat. Technically it is harder than its farming neighbour. The game runs on Unreal Engine 4, and playing outside audio in its dialogues takes a deeper hook than in Stardew Valley. The niche is completely free, and cozy games have a large and warm audience. That is why the island stands in the second wave of projects.</description>
+<content:encoded><![CDATA[<p>More than seventy islanders talk only in subtitles. A short interjection sounds at the start of a line, and that is all. There are no voice mods in any language yet. The text is translated into nine official languages, among them English, German, Spanish, French, Portuguese, Indonesian, Japanese, Korean and Chinese. There is no official Russian, so the Russian version would start with a translation. It is a single-player game, with co-op and no anti-cheat. Technically it is harder than its farming neighbour. The game runs on Unreal Engine 4, and playing outside audio in its dialogues takes a deeper hook than in Stardew Valley. The niche is completely free, and cozy games have a large and warm audience. That is why the island stands in the second wave of projects.</p>]]></content:encoded>
 </item>
 <item>
 <title>Project page opened</title>
@@ -96,6 +180,20 @@
 <content:encoded><![CDATA[<p>This page collects everything about the project: where it stands, what is planned, and news as they come. Nothing is released for the game yet. Every post lands in the RSS feed with tags for the game, the language and the type of post, so a reader can follow one game, one language or everything at once. The list of games slides out from the right edge of the page.</p>]]></content:encoded>
 </item>
 <item>
+<title>What we know about Kenshi</title>
+<link>https://famousmonsterr.github.io/#post-what-we-know-en</link>
+<guid isPermaLink="false">https://famousmonsterr.github.io/kenshi/what-we-know/en</guid>
+<pubDate>Sat, 19 Dec 2026 12:00:00 +0000</pubDate>
+<dc:language>en</dc:language>
+<category>game:kenshi</category>
+<category>lang:en</category>
+<category>type:status</category>
+<category>ai-generated</category>
+<category>fan-mod</category>
+<description>Squads talk on the road, strangers talk in bars, and books keep the lore, all of it as text only. The game has no speech at all, and it has nine official text languages, Russian among them. Nobody has released a voice mod for it. The first prototypes, shown in August 2026, remain early tests. The reason is technical. The game runs on the proprietary OGRE engine, the official editor cannot attach sound to a line, and a voice-over needs a C++ plugin. The strengths lie elsewhere. The audience is very loyal, and the niche is empty in all nine languages. The game is strictly single-player with no anti-cheat, so a mod carries no risk of a ban. That makes Kenshi a project for the second wave. It will take more engineering than the games before it.</description>
+<content:encoded><![CDATA[<p>Squads talk on the road, strangers talk in bars, and books keep the lore, all of it as text only. The game has no speech at all, and it has nine official text languages, Russian among them. Nobody has released a voice mod for it. The first prototypes, shown in August 2026, remain early tests. The reason is technical. The game runs on the proprietary OGRE engine, the official editor cannot attach sound to a line, and a voice-over needs a C++ plugin. The strengths lie elsewhere. The audience is very loyal, and the niche is empty in all nine languages. The game is strictly single-player with no anti-cheat, so a mod carries no risk of a ban. That makes Kenshi a project for the second wave. It will take more engineering than the games before it.</p>]]></content:encoded>
+</item>
+<item>
 <title>Project page opened</title>
 <link>https://famousmonsterr.github.io/#post-page-opened-en</link>
 <guid isPermaLink="false">https://famousmonsterr.github.io/kenshi/page-opened/en</guid>
@@ -108,6 +206,20 @@
 <category>fan-mod</category>
 <description>This page collects everything about the project: where it stands, what is planned, and news as they come. Nothing is released for the game yet. Every post lands in the RSS feed with tags for the game, the language and the type of post, so a reader can follow one game, one language or everything at once. The list of games slides out from the right edge of the page.</description>
 <content:encoded><![CDATA[<p>This page collects everything about the project: where it stands, what is planned, and news as they come. Nothing is released for the game yet. Every post lands in the RSS feed with tags for the game, the language and the type of post, so a reader can follow one game, one language or everything at once. The list of games slides out from the right edge of the page.</p>]]></content:encoded>
+</item>
+<item>
+<title>What we know about Undertale</title>
+<link>https://famousmonsterr.github.io/#post-what-we-know-en</link>
+<guid isPermaLink="false">https://famousmonsterr.github.io/undertale/what-we-know/en</guid>
+<pubDate>Sat, 19 Dec 2026 12:00:00 +0000</pubDate>
+<dc:language>en</dc:language>
+<category>game:undertale</category>
+<category>lang:en</category>
+<category>type:status</category>
+<category>ai-generated</category>
+<category>fan-mod</category>
+<description>Characters speak in 8-bit beeps over text. The text itself exists officially in two languages, English and Japanese. The rest are fan translations. A few fan dub projects exist, mostly for YouTube, but there is no recognized voice mod for the game. The game has not been patched for years and its structure is well studied, so a mod would not break with updates. The text is short, the characters are memorable, and streamers love the game. There is one limit. With only two official languages, the other voice packs would have to be matched to fan translations.</description>
+<content:encoded><![CDATA[<p>Characters speak in 8-bit beeps over text. The text itself exists officially in two languages, English and Japanese. The rest are fan translations. A few fan dub projects exist, mostly for YouTube, but there is no recognized voice mod for the game. The game has not been patched for years and its structure is well studied, so a mod would not break with updates. The text is short, the characters are memorable, and streamers love the game. There is one limit. With only two official languages, the other voice packs would have to be matched to fan translations.</p>]]></content:encoded>
 </item>
 <item>
 <title>Project page opened</title>
@@ -124,6 +236,20 @@
 <content:encoded><![CDATA[<p>This page collects everything about the project: where it stands, what is planned, and news as they come. Nothing is released for the game yet. Every post lands in the RSS feed with tags for the game, the language and the type of post, so a reader can follow one game, one language or everything at once. The list of games slides out from the right edge of the page.</p>]]></content:encoded>
 </item>
 <item>
+<title>What we know about DELTARUNE</title>
+<link>https://famousmonsterr.github.io/#post-what-we-know-en</link>
+<guid isPermaLink="false">https://famousmonsterr.github.io/deltarune/what-we-know/en</guid>
+<pubDate>Sat, 19 Dec 2026 12:00:00 +0000</pubDate>
+<dc:language>en</dc:language>
+<category>game:deltarune</category>
+<category>lang:en</category>
+<category>type:status</category>
+<category>ai-generated</category>
+<category>fan-mod</category>
+<description>Like its predecessor, DELTARUNE talks in 8-bit beeps, and only a couple of short samples for bosses sound like a voice. The text exists officially in English and Japanese. The rest are fan translations. Fans have recorded many dubs for YouTube, but there is no single mod that voices all the chapters inside the game. Each new chapter changes the game files, so a voice mod has to be adapted after every release. The game is single-player with no anti-cheat. The potential is large. On chapter releases the audience rises past fifty thousand players, and the text is compact.</description>
+<content:encoded><![CDATA[<p>Like its predecessor, DELTARUNE talks in 8-bit beeps, and only a couple of short samples for bosses sound like a voice. The text exists officially in English and Japanese. The rest are fan translations. Fans have recorded many dubs for YouTube, but there is no single mod that voices all the chapters inside the game. Each new chapter changes the game files, so a voice mod has to be adapted after every release. The game is single-player with no anti-cheat. The potential is large. On chapter releases the audience rises past fifty thousand players, and the text is compact.</p>]]></content:encoded>
+</item>
+<item>
 <title>Project page opened</title>
 <link>https://famousmonsterr.github.io/#post-page-opened-en</link>
 <guid isPermaLink="false">https://famousmonsterr.github.io/deltarune/page-opened/en</guid>
@@ -138,6 +264,20 @@
 <content:encoded><![CDATA[<p>This page collects everything about the project: where it stands, what is planned, and news as they come. Nothing is released for the game yet. Every post lands in the RSS feed with tags for the game, the language and the type of post, so a reader can follow one game, one language or everything at once. The list of games slides out from the right edge of the page.</p>]]></content:encoded>
 </item>
 <item>
+<title>What we know about Crusader Kings III</title>
+<link>https://famousmonsterr.github.io/#post-what-we-know-en</link>
+<guid isPermaLink="false">https://famousmonsterr.github.io/ck3/what-we-know/en</guid>
+<pubDate>Sat, 19 Dec 2026 12:00:00 +0000</pubDate>
+<dc:language>en</dc:language>
+<category>game:ck3</category>
+<category>lang:en</category>
+<category>type:status</category>
+<category>ai-generated</category>
+<category>fan-mod</category>
+<description>Courts speak through thousands of event windows, and the only sounds are laughs, sighs and shouts. There is no official speech in any of the eight official languages, Russian among them. Fans have written utilities that read the screen aloud with a synthetic voice on a hot key, but there is no recorded voice-over. The difficulty is not limited to engineering. Many lines are assembled at play time from names and titles, so a line recorded in advance will not fit every character. A mod that changes the game&amp;#x27;s scripts changes its checksum as well, so in multiplayer every player would need the same mod. Since patch 1.9 achievements keep working with mods. That is why this project waits for the second wave, and for a solution that leaves the game&amp;#x27;s files alone.</description>
+<content:encoded><![CDATA[<p>Courts speak through thousands of event windows, and the only sounds are laughs, sighs and shouts. There is no official speech in any of the eight official languages, Russian among them. Fans have written utilities that read the screen aloud with a synthetic voice on a hot key, but there is no recorded voice-over. The difficulty is not limited to engineering. Many lines are assembled at play time from names and titles, so a line recorded in advance will not fit every character. A mod that changes the game&#x27;s scripts changes its checksum as well, so in multiplayer every player would need the same mod. Since patch 1.9 achievements keep working with mods. That is why this project waits for the second wave, and for a solution that leaves the game&#x27;s files alone.</p>]]></content:encoded>
+</item>
+<item>
 <title>Project page opened</title>
 <link>https://famousmonsterr.github.io/#post-page-opened-en</link>
 <guid isPermaLink="false">https://famousmonsterr.github.io/ck3/page-opened/en</guid>
@@ -150,6 +290,20 @@
 <category>fan-mod</category>
 <description>This page collects everything about the project: where it stands, what is planned, and news as they come. Nothing is released for the game yet. Every post lands in the RSS feed with tags for the game, the language and the type of post, so a reader can follow one game, one language or everything at once. The list of games slides out from the right edge of the page.</description>
 <content:encoded><![CDATA[<p>This page collects everything about the project: where it stands, what is planned, and news as they come. Nothing is released for the game yet. Every post lands in the RSS feed with tags for the game, the language and the type of post, so a reader can follow one game, one language or everything at once. The list of games slides out from the right edge of the page.</p>]]></content:encoded>
+</item>
+<item>
+<title>What we know about RimWorld</title>
+<link>https://famousmonsterr.github.io/#post-what-we-know-en</link>
+<guid isPermaLink="false">https://famousmonsterr.github.io/rimworld/what-we-know/en</guid>
+<pubDate>Sat, 19 Dec 2026 12:00:00 +0000</pubDate>
+<dc:language>en</dc:language>
+<category>game:rimworld</category>
+<category>lang:en</category>
+<category>type:status</category>
+<category>ai-generated</category>
+<category>fan-mod</category>
+<description>The narrator, the quests and the colonists speak only in text, in more than thirty official languages. The game has no recorded speech at all. One community mod, RimTalk, generates colonist lines and reads them with a local synthetic voice in real time. The events and quests of the original game have no recorded voice-over in any language. The catch is in how the texts are built. Many of them are put together at play time from rules and variables, so a line recorded in advance fits only the static part, such as the narrator&amp;#x27;s intros and the fixed lore texts. The rest would need a local synthesis engine inside the mod. The game is single-player, mods are officially supported, and the audience is large and steady. That puts RimWorld in the second wave.</description>
+<content:encoded><![CDATA[<p>The narrator, the quests and the colonists speak only in text, in more than thirty official languages. The game has no recorded speech at all. One community mod, RimTalk, generates colonist lines and reads them with a local synthetic voice in real time. The events and quests of the original game have no recorded voice-over in any language. The catch is in how the texts are built. Many of them are put together at play time from rules and variables, so a line recorded in advance fits only the static part, such as the narrator&#x27;s intros and the fixed lore texts. The rest would need a local synthesis engine inside the mod. The game is single-player, mods are officially supported, and the audience is large and steady. That puts RimWorld in the second wave.</p>]]></content:encoded>
 </item>
 <item>
 <title>Project page opened</title>
