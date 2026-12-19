@@ -316,8 +316,32 @@
   }
 
   var snapshot = readSnapshot();
-  if (!snapshot || !snapshot.games) { return; }
-  build(snapshot);
-  nudge();
-  refresh(snapshot);
+  if (snapshot && snapshot.games) {
+    build(snapshot);
+    nudge();
+    refresh(snapshot);
+    return;
+  }
+  // без снимка на странице: готовый набор с хаба и своя таблица стилей,
+  // так что чужому сайту достаточно одной строки <script>
+  if (!/^https?:/i.test(cfg.hub)) { return; }
+  var base = cfg.hub.replace(/\/?$/, '/') + 'assets/net/';
+  var start = function () {
+    try {
+      fetch(base + encodeURIComponent(cfg.lang) + '.json', { cache: 'no-store' })
+        .then(function (response) { return response.ok ? response.json() : null; })
+        .then(function (data) { if (data && data.games) { build(data); nudge(); } })
+        .catch(function () { /* хаб недоступен, панели на этой странице нет */ });
+    } catch (e) { /* fetch недоступен */ }
+  };
+  if (document.querySelector('link[href*="/assets/net/net.css"]')) {
+    start();
+  } else {
+    var link = document.createElement('link');
+    link.rel = 'stylesheet';
+    link.href = base + 'net.css';
+    link.onload = start;
+    link.onerror = start;
+    document.head.appendChild(link);
+  }
 })();
