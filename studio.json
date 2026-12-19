@@ -227,7 +227,7 @@
    "steam": "https://store.steampowered.com/app/1030300/Hollow_Knight_Silksong/",
    "wave": 1,
    "order": 3,
-   "goal": null,
+   "goal": 80000,
    "site_repo": "https://github.com/FamousMonsterr/silksongvoice-site",
    "modified": "2026-12-19",
    "feeds": {

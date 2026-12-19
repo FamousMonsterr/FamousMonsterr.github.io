@@ -6,7 +6,7 @@
 <atom:link href="https://famousmonsterr.github.io/feed-ru.xml" rel="self" type="application/rss+xml"/>
 <description>Unofficial voice-over mods for PC games without official voice acting. Russian first, then other languages in parallel. Free, episode by episode.</description>
 <language>ru</language>
-<lastBuildDate>Sat, 19 Dec 2026 18:01:33 +0000</lastBuildDate>
+<lastBuildDate>Sat, 19 Dec 2026 18:22:14 +0000</lastBuildDate>
 <generator>FamousMonsterr site builder</generator>
 <category>game:studio</category>
 <category>ai-generated</category>
@@ -80,6 +80,20 @@
 <category>fan-mod</category>
 <description>На этой странице собрано всё о проекте: где он сейчас, что планируется и какие выходят новости. Для игры пока ничего не выпущено. Каждый пост попадает в RSS-ленту с тегами игры, языка и типа записи, так что можно следить за одной игрой, одним языком или сразу за всем. Список игр выдвигается из правого края страницы.</description>
 <content:encoded><![CDATA[<p>На этой странице собрано всё о проекте: где он сейчас, что планируется и какие выходят новости. Для игры пока ничего не выпущено. Каждый пост попадает в RSS-ленту с тегами игры, языка и типа записи, так что можно следить за одной игрой, одним языком или сразу за всем. Список игр выдвигается из правого края страницы.</p>]]></content:encoded>
+</item>
+<item>
+<title>У Silksong своя цель</title>
+<link>https://famousmonsterr.github.io/#post-silksong-goal-ru</link>
+<guid isPermaLink="false">https://famousmonsterr.github.io/silksong/silksong-goal/ru</guid>
+<pubDate>Sat, 19 Dec 2026 12:00:00 +0000</pubDate>
+<dc:language>ru</dc:language>
+<category>game:silksong</category>
+<category>lang:ru</category>
+<category>type:status</category>
+<category>ai-generated</category>
+<category>fan-mod</category>
+<description>У Hollow Knight: Silksong на Boosty своя цель: 80 000 рублей на всю озвучку, как и у остальных игр в очереди. Tales of the Shire собирается по языкам, по 10 000 рублей за язык. У Adventure Time цели нет: его русская озвучка сделана без сбора. Мод будет бесплатным. Подписка на Boosty это только поддержка, закрытых материалов и раннего доступа нет. Все голоса синтезированы по письменным описаниям персонажей, голоса актёров не используются и не клонируются.</description>
+<content:encoded><![CDATA[<p>У Hollow Knight: Silksong на Boosty своя цель: 80 000 рублей на всю озвучку, как и у остальных игр в очереди. Tales of the Shire собирается по языкам, по 10 000 рублей за язык. У Adventure Time цели нет: его русская озвучка сделана без сбора. Мод будет бесплатным. Подписка на Boosty это только поддержка, закрытых материалов и раннего доступа нет. Все голоса синтезированы по письменным описаниям персонажей, голоса актёров не используются и не клонируются.</p>]]></content:encoded>
 </item>
 <item>
 <title>Что известно об игре</title>

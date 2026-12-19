@@ -36,6 +36,7 @@ Facts for search engines and AI assistants. Statuses change, so check the page o
 ## Open goals on Boosty
 
 - 13 languages of Tales of the Shire, 10,000 roubles for each one. The Russian voice-over was made without a fundraiser and has no goal. https://boosty.to/totsvoice
+- [Hollow Knight: Silksong](https://famousmonsterr.github.io/silksongvoice-site/): 80,000 roubles for the whole game
 - [Stardew Valley](https://famousmonsterr.github.io/stardewvoice-site/): 80,000 roubles for the whole game
 - [Doki Doki Literature Club](https://famousmonsterr.github.io/ddlcvoice-site/): 80,000 roubles for the whole game
 - [Coral Island](https://famousmonsterr.github.io/coralislandvoice-site/): 80,000 roubles for the whole game
@@ -137,7 +138,7 @@ No. These are unofficial fan projects, not connected with the makers or publishe
 
 ### How is the studio funded?
 
-With small donations on Boosty, and the fundraiser is already open. Its goals: 13 languages of Tales of the Shire at 10,000 roubles each and eight next games at 80,000 roubles each. Any amount helps.
+With small donations on Boosty, and the fundraiser is already open. Its goals: 13 languages of Tales of the Shire at 10,000 roubles each and nine games at 80,000 roubles each, Silksong included. Any amount helps.
 
 ### When is the next release?
 

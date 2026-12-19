@@ -36,6 +36,7 @@
 ## Открытые цели на Boosty
 
 - 13 языков Tales of the Shire, по 10 000 рублей за каждый. Русская озвучка сделана без сбора, цели на неё нет. https://boosty.to/totsvoice
+- [Hollow Knight: Silksong](https://famousmonsterr.github.io/silksongvoice-site/): 80 000 рублей на всю игру
 - [Stardew Valley](https://famousmonsterr.github.io/stardewvoice-site/): 80 000 рублей на всю игру
 - [Doki Doki Literature Club](https://famousmonsterr.github.io/ddlcvoice-site/): 80 000 рублей на всю игру
 - [Coral Island](https://famousmonsterr.github.io/coralislandvoice-site/): 80 000 рублей на всю игру
@@ -79,7 +80,7 @@
 
 ### На что живёт студия?
 
-На небольшие донаты через Boosty, сбор уже открыт. Там стоят цели: 13 языков Tales of the Shire по 10 000 рублей и восемь следующих игр по 80 000 рублей. Помогает любая сумма.
+На небольшие донаты через Boosty, сбор уже открыт. Там стоят цели: 13 языков Tales of the Shire по 10 000 рублей и девять игр по 80 000 рублей, Silksong в их числе. Помогает любая сумма.
 
 ### Когда следующий выпуск?
 

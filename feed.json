@@ -93,6 +93,21 @@
    ]
   },
   {
+   "id": "https://famousmonsterr.github.io/silksong/silksong-goal/ru",
+   "url": "https://famousmonsterr.github.io/#post-silksong-goal-ru",
+   "title": "У Silksong своя цель",
+   "language": "ru",
+   "content_html": "<p>У Hollow Knight: Silksong на Boosty своя цель: 80 000 рублей на всю озвучку, как и у остальных игр в очереди. Tales of the Shire собирается по языкам, по 10 000 рублей за язык. У Adventure Time цели нет: его русская озвучка сделана без сбора. Мод будет бесплатным. Подписка на Boosty это только поддержка, закрытых материалов и раннего доступа нет. Все голоса синтезированы по письменным описаниям персонажей, голоса актёров не используются и не клонируются.</p>",
+   "date_published": "2026-12-19T12:00:00Z",
+   "tags": [
+    "game:silksong",
+    "lang:ru",
+    "type:status",
+    "ai-generated",
+    "fan-mod"
+   ]
+  },
+  {
    "id": "https://famousmonsterr.github.io/silksong/what-we-know/ru",
    "url": "https://famousmonsterr.github.io/#post-what-we-know-ru",
    "title": "Что известно об игре",
@@ -431,6 +446,21 @@
    "date_published": "2026-12-19T12:00:00Z",
    "tags": [
     "game:atvoice",
+    "lang:en",
+    "type:status",
+    "ai-generated",
+    "fan-mod"
+   ]
+  },
+  {
+   "id": "https://famousmonsterr.github.io/silksong/silksong-goal/en",
+   "url": "https://famousmonsterr.github.io/#post-silksong-goal-en",
+   "title": "Silksong gets its own goal",
+   "language": "en",
+   "content_html": "<p>Hollow Knight: Silksong has a goal of its own on Boosty: 80,000 roubles for the whole voice-over, the same sum as for the other games in line. Tales of the Shire is collected language by language, 10,000 roubles per language. Adventure Time has no goal: its Russian voice-over was made without a fundraiser. The mod will be free. A subscription on Boosty is support only, with no closed materials and no early access. All voices are synthesized from written descriptions of the characters. No actor&#x27;s voice is used or cloned.</p>",
+   "date_published": "2026-12-19T12:00:00Z",
+   "tags": [
+    "game:silksong",
     "lang:en",
     "type:status",
     "ai-generated",
