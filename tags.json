@@ -1,0 +1,81 @@
+{
+ "version": 1,
+ "updated": "2026-12-19",
+ "families": [
+  {
+   "prefix": "game:",
+   "en": "Project",
+   "ru": "Проект",
+   "values": "id of the game from games.json (game:silksong, game:stardew)"
+  },
+  {
+   "prefix": "lang:",
+   "en": "Language",
+   "ru": "Язык",
+   "values": "ISO code of the voice language or of the text (lang:ru, lang:en, lang:pt-BR, lang:zh-CN)"
+  },
+  {
+   "prefix": "type:",
+   "en": "Content type",
+   "ru": "Тип записи",
+   "values": [
+    {
+     "value": "type:release",
+     "en": "a released episode or language pack",
+     "ru": "выпущенный эпизод или языковой пакет"
+    },
+    {
+     "value": "type:progress",
+     "en": "progress report with numbers",
+     "ru": "отчёт о прогрессе с числами"
+    },
+    {
+     "value": "type:voice-sample",
+     "en": "voice sample or cast announcement",
+     "ru": "образец голоса или объявление состава"
+    },
+    {
+     "value": "type:video",
+     "en": "video",
+     "ru": "видео"
+    },
+    {
+     "value": "type:status",
+     "en": "project status, page opened, queue change",
+     "ru": "статус проекта, открылась страница, изменение очереди"
+    },
+    {
+     "value": "type:devlog",
+     "en": "how a technical problem was solved, in plain words",
+     "ru": "как решалась техническая задача, простыми словами"
+    }
+   ]
+  },
+  {
+   "prefix": "platform:",
+   "en": "Platform",
+   "ru": "Платформа",
+   "values": [
+    "platform:pc",
+    "platform:steam-deck",
+    "platform:linux"
+   ]
+  },
+  {
+   "tag": "ai-generated",
+   "en": "Synthesized voices",
+   "ru": "Синтезированные голоса",
+   "mandatory": true
+  },
+  {
+   "tag": "accessibility",
+   "en": "For players who read with difficulty",
+   "ru": "Для игроков, которым трудно читать"
+  },
+  {
+   "tag": "fan-mod",
+   "en": "Unofficial fan mod",
+   "ru": "Неофициальный фанатский мод"
+  }
+ ]
+}

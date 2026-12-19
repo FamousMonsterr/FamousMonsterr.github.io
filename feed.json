@@ -1,0 +1,351 @@
+{
+ "version": "https://jsonfeed.org/version/1.1",
+ "title": "FamousMonsterr - voice-over mods for games without voices",
+ "home_page_url": "https://famousmonsterr.github.io/",
+ "feed_url": "https://famousmonsterr.github.io/feed.json",
+ "language": "en",
+ "description": "Unofficial voice-over mods for PC games without official voice acting. Russian first, then other languages in parallel. Free, episode by episode.",
+ "tags": [
+  "game:studio",
+  "ai-generated",
+  "fan-mod"
+ ],
+ "authors": [
+  {
+   "name": "FamousMonsterr",
+   "url": "https://famousmonsterr.github.io/"
+  }
+ ],
+ "items": [
+  {
+   "id": "https://famousmonsterr.github.io/hub/hub-opened/ru",
+   "url": "https://famousmonsterr.github.io/#post-hub-opened-ru",
+   "title": "Открылся сайт студии",
+   "language": "ru",
+   "content_html": "<p>Сайт студии открыт. Здесь одиннадцать проектов со статусами и ссылками, а на каждой новой странице проекта есть выдвижная панель со всеми остальными играми. Ленты помечены тегами с первого дня: игра, язык и тип записи у каждого поста. Подписываться можно на всё сразу или на один проект. Аккаунты на других площадках появятся в ссылках по мере настройки.</p>",
+   "date_published": "2026-12-19T12:00:00Z",
+   "tags": [
+    "game:hub",
+    "lang:ru",
+    "type:status",
+    "ai-generated",
+    "fan-mod"
+   ]
+  },
+  {
+   "id": "https://famousmonsterr.github.io/atvoice/page-opened/ru",
+   "url": "https://famousmonsterr.github.io/#post-page-opened-ru",
+   "title": "Открылась страница проекта",
+   "language": "ru",
+   "content_html": "<p>На этой странице собрано всё о проекте: где он сейчас, что планируется и какие выходят новости. Для игры пока ничего не выпущено. Каждый пост попадает в RSS-ленту с тегами игры, языка и типа записи, так что можно следить за одной игрой, одним языком или сразу за всем. Список игр выдвигается из правого края страницы.</p>",
+   "date_published": "2026-12-19T12:00:00Z",
+   "tags": [
+    "game:atvoice",
+    "lang:ru",
+    "type:status",
+    "ai-generated",
+    "fan-mod"
+   ]
+  },
+  {
+   "id": "https://famousmonsterr.github.io/silksong/page-opened/ru",
+   "url": "https://famousmonsterr.github.io/#post-page-opened-ru",
+   "title": "Открылась страница проекта",
+   "language": "ru",
+   "content_html": "<p>На этой странице собрано всё о проекте: где он сейчас, что планируется и какие выходят новости. Для игры пока ничего не выпущено. Каждый пост попадает в RSS-ленту с тегами игры, языка и типа записи, так что можно следить за одной игрой, одним языком или сразу за всем. Список игр выдвигается из правого края страницы.</p>",
+   "date_published": "2026-12-19T12:00:00Z",
+   "tags": [
+    "game:silksong",
+    "lang:ru",
+    "type:status",
+    "ai-generated",
+    "fan-mod"
+   ]
+  },
+  {
+   "id": "https://famousmonsterr.github.io/stardew/page-opened/ru",
+   "url": "https://famousmonsterr.github.io/#post-page-opened-ru",
+   "title": "Открылась страница проекта",
+   "language": "ru",
+   "content_html": "<p>На этой странице собрано всё о проекте: где он сейчас, что планируется и какие выходят новости. Для игры пока ничего не выпущено. Каждый пост попадает в RSS-ленту с тегами игры, языка и типа записи, так что можно следить за одной игрой, одним языком или сразу за всем. Список игр выдвигается из правого края страницы.</p>",
+   "date_published": "2026-12-19T12:00:00Z",
+   "tags": [
+    "game:stardew",
+    "lang:ru",
+    "type:status",
+    "ai-generated",
+    "fan-mod"
+   ]
+  },
+  {
+   "id": "https://famousmonsterr.github.io/ddlc/page-opened/ru",
+   "url": "https://famousmonsterr.github.io/#post-page-opened-ru",
+   "title": "Открылась страница проекта",
+   "language": "ru",
+   "content_html": "<p>На этой странице собрано всё о проекте: где он сейчас, что планируется и какие выходят новости. Для игры пока ничего не выпущено. Каждый пост попадает в RSS-ленту с тегами игры, языка и типа записи, так что можно следить за одной игрой, одним языком или сразу за всем. Список игр выдвигается из правого края страницы.</p>",
+   "date_published": "2026-12-19T12:00:00Z",
+   "tags": [
+    "game:ddlc",
+    "lang:ru",
+    "type:status",
+    "ai-generated",
+    "fan-mod"
+   ]
+  },
+  {
+   "id": "https://famousmonsterr.github.io/coralisland/page-opened/ru",
+   "url": "https://famousmonsterr.github.io/#post-page-opened-ru",
+   "title": "Открылась страница проекта",
+   "language": "ru",
+   "content_html": "<p>На этой странице собрано всё о проекте: где он сейчас, что планируется и какие выходят новости. Для игры пока ничего не выпущено. Каждый пост попадает в RSS-ленту с тегами игры, языка и типа записи, так что можно следить за одной игрой, одним языком или сразу за всем. Список игр выдвигается из правого края страницы.</p>",
+   "date_published": "2026-12-19T12:00:00Z",
+   "tags": [
+    "game:coralisland",
+    "lang:ru",
+    "type:status",
+    "ai-generated",
+    "fan-mod"
+   ]
+  },
+  {
+   "id": "https://famousmonsterr.github.io/kenshi/page-opened/ru",
+   "url": "https://famousmonsterr.github.io/#post-page-opened-ru",
+   "title": "Открылась страница проекта",
+   "language": "ru",
+   "content_html": "<p>На этой странице собрано всё о проекте: где он сейчас, что планируется и какие выходят новости. Для игры пока ничего не выпущено. Каждый пост попадает в RSS-ленту с тегами игры, языка и типа записи, так что можно следить за одной игрой, одним языком или сразу за всем. Список игр выдвигается из правого края страницы.</p>",
+   "date_published": "2026-12-19T12:00:00Z",
+   "tags": [
+    "game:kenshi",
+    "lang:ru",
+    "type:status",
+    "ai-generated",
+    "fan-mod"
+   ]
+  },
+  {
+   "id": "https://famousmonsterr.github.io/undertale/page-opened/ru",
+   "url": "https://famousmonsterr.github.io/#post-page-opened-ru",
+   "title": "Открылась страница проекта",
+   "language": "ru",
+   "content_html": "<p>На этой странице собрано всё о проекте: где он сейчас, что планируется и какие выходят новости. Для игры пока ничего не выпущено. Каждый пост попадает в RSS-ленту с тегами игры, языка и типа записи, так что можно следить за одной игрой, одним языком или сразу за всем. Список игр выдвигается из правого края страницы.</p>",
+   "date_published": "2026-12-19T12:00:00Z",
+   "tags": [
+    "game:undertale",
+    "lang:ru",
+    "type:status",
+    "ai-generated",
+    "fan-mod"
+   ]
+  },
+  {
+   "id": "https://famousmonsterr.github.io/deltarune/page-opened/ru",
+   "url": "https://famousmonsterr.github.io/#post-page-opened-ru",
+   "title": "Открылась страница проекта",
+   "language": "ru",
+   "content_html": "<p>На этой странице собрано всё о проекте: где он сейчас, что планируется и какие выходят новости. Для игры пока ничего не выпущено. Каждый пост попадает в RSS-ленту с тегами игры, языка и типа записи, так что можно следить за одной игрой, одним языком или сразу за всем. Список игр выдвигается из правого края страницы.</p>",
+   "date_published": "2026-12-19T12:00:00Z",
+   "tags": [
+    "game:deltarune",
+    "lang:ru",
+    "type:status",
+    "ai-generated",
+    "fan-mod"
+   ]
+  },
+  {
+   "id": "https://famousmonsterr.github.io/ck3/page-opened/ru",
+   "url": "https://famousmonsterr.github.io/#post-page-opened-ru",
+   "title": "Открылась страница проекта",
+   "language": "ru",
+   "content_html": "<p>На этой странице собрано всё о проекте: где он сейчас, что планируется и какие выходят новости. Для игры пока ничего не выпущено. Каждый пост попадает в RSS-ленту с тегами игры, языка и типа записи, так что можно следить за одной игрой, одним языком или сразу за всем. Список игр выдвигается из правого края страницы.</p>",
+   "date_published": "2026-12-19T12:00:00Z",
+   "tags": [
+    "game:ck3",
+    "lang:ru",
+    "type:status",
+    "ai-generated",
+    "fan-mod"
+   ]
+  },
+  {
+   "id": "https://famousmonsterr.github.io/rimworld/page-opened/ru",
+   "url": "https://famousmonsterr.github.io/#post-page-opened-ru",
+   "title": "Открылась страница проекта",
+   "language": "ru",
+   "content_html": "<p>На этой странице собрано всё о проекте: где он сейчас, что планируется и какие выходят новости. Для игры пока ничего не выпущено. Каждый пост попадает в RSS-ленту с тегами игры, языка и типа записи, так что можно следить за одной игрой, одним языком или сразу за всем. Список игр выдвигается из правого края страницы.</p>",
+   "date_published": "2026-12-19T12:00:00Z",
+   "tags": [
+    "game:rimworld",
+    "lang:ru",
+    "type:status",
+    "ai-generated",
+    "fan-mod"
+   ]
+  },
+  {
+   "id": "https://famousmonsterr.github.io/hub/hub-opened/en",
+   "url": "https://famousmonsterr.github.io/#post-hub-opened-en",
+   "title": "The studio site is open",
+   "language": "en",
+   "content_html": "<p>The studio site is open. It lists eleven projects with their status and links, and every new project page has a sliding panel with all the other games. The feeds are tagged from day one: game, language and post type on every item. Subscribe to everything or to a single project. Accounts on other platforms will appear in the links as they are set up.</p>",
+   "date_published": "2026-12-19T12:00:00Z",
+   "tags": [
+    "game:hub",
+    "lang:en",
+    "type:status",
+    "ai-generated",
+    "fan-mod"
+   ]
+  },
+  {
+   "id": "https://famousmonsterr.github.io/atvoice/page-opened/en",
+   "url": "https://famousmonsterr.github.io/#post-page-opened-en",
+   "title": "Project page opened",
+   "language": "en",
+   "content_html": "<p>This page collects everything about the project: where it stands, what is planned, and news as they come. Nothing is released for the game yet. Every post lands in the RSS feed with tags for the game, the language and the type of post, so a reader can follow one game, one language or everything at once. The list of games slides out from the right edge of the page.</p>",
+   "date_published": "2026-12-19T12:00:00Z",
+   "tags": [
+    "game:atvoice",
+    "lang:en",
+    "type:status",
+    "ai-generated",
+    "fan-mod"
+   ]
+  },
+  {
+   "id": "https://famousmonsterr.github.io/silksong/page-opened/en",
+   "url": "https://famousmonsterr.github.io/#post-page-opened-en",
+   "title": "Project page opened",
+   "language": "en",
+   "content_html": "<p>This page collects everything about the project: where it stands, what is planned, and news as they come. Nothing is released for the game yet. Every post lands in the RSS feed with tags for the game, the language and the type of post, so a reader can follow one game, one language or everything at once. The list of games slides out from the right edge of the page.</p>",
+   "date_published": "2026-12-19T12:00:00Z",
+   "tags": [
+    "game:silksong",
+    "lang:en",
+    "type:status",
+    "ai-generated",
+    "fan-mod"
+   ]
+  },
+  {
+   "id": "https://famousmonsterr.github.io/stardew/page-opened/en",
+   "url": "https://famousmonsterr.github.io/#post-page-opened-en",
+   "title": "Project page opened",
+   "language": "en",
+   "content_html": "<p>This page collects everything about the project: where it stands, what is planned, and news as they come. Nothing is released for the game yet. Every post lands in the RSS feed with tags for the game, the language and the type of post, so a reader can follow one game, one language or everything at once. The list of games slides out from the right edge of the page.</p>",
+   "date_published": "2026-12-19T12:00:00Z",
+   "tags": [
+    "game:stardew",
+    "lang:en",
+    "type:status",
+    "ai-generated",
+    "fan-mod"
+   ]
+  },
+  {
+   "id": "https://famousmonsterr.github.io/ddlc/page-opened/en",
+   "url": "https://famousmonsterr.github.io/#post-page-opened-en",
+   "title": "Project page opened",
+   "language": "en",
+   "content_html": "<p>This page collects everything about the project: where it stands, what is planned, and news as they come. Nothing is released for the game yet. Every post lands in the RSS feed with tags for the game, the language and the type of post, so a reader can follow one game, one language or everything at once. The list of games slides out from the right edge of the page.</p>",
+   "date_published": "2026-12-19T12:00:00Z",
+   "tags": [
+    "game:ddlc",
+    "lang:en",
+    "type:status",
+    "ai-generated",
+    "fan-mod"
+   ]
+  },
+  {
+   "id": "https://famousmonsterr.github.io/coralisland/page-opened/en",
+   "url": "https://famousmonsterr.github.io/#post-page-opened-en",
+   "title": "Project page opened",
+   "language": "en",
+   "content_html": "<p>This page collects everything about the project: where it stands, what is planned, and news as they come. Nothing is released for the game yet. Every post lands in the RSS feed with tags for the game, the language and the type of post, so a reader can follow one game, one language or everything at once. The list of games slides out from the right edge of the page.</p>",
+   "date_published": "2026-12-19T12:00:00Z",
+   "tags": [
+    "game:coralisland",
+    "lang:en",
+    "type:status",
+    "ai-generated",
+    "fan-mod"
+   ]
+  },
+  {
+   "id": "https://famousmonsterr.github.io/kenshi/page-opened/en",
+   "url": "https://famousmonsterr.github.io/#post-page-opened-en",
+   "title": "Project page opened",
+   "language": "en",
+   "content_html": "<p>This page collects everything about the project: where it stands, what is planned, and news as they come. Nothing is released for the game yet. Every post lands in the RSS feed with tags for the game, the language and the type of post, so a reader can follow one game, one language or everything at once. The list of games slides out from the right edge of the page.</p>",
+   "date_published": "2026-12-19T12:00:00Z",
+   "tags": [
+    "game:kenshi",
+    "lang:en",
+    "type:status",
+    "ai-generated",
+    "fan-mod"
+   ]
+  },
+  {
+   "id": "https://famousmonsterr.github.io/undertale/page-opened/en",
+   "url": "https://famousmonsterr.github.io/#post-page-opened-en",
+   "title": "Project page opened",
+   "language": "en",
+   "content_html": "<p>This page collects everything about the project: where it stands, what is planned, and news as they come. Nothing is released for the game yet. Every post lands in the RSS feed with tags for the game, the language and the type of post, so a reader can follow one game, one language or everything at once. The list of games slides out from the right edge of the page.</p>",
+   "date_published": "2026-12-19T12:00:00Z",
+   "tags": [
+    "game:undertale",
+    "lang:en",
+    "type:status",
+    "ai-generated",
+    "fan-mod"
+   ]
+  },
+  {
+   "id": "https://famousmonsterr.github.io/deltarune/page-opened/en",
+   "url": "https://famousmonsterr.github.io/#post-page-opened-en",
+   "title": "Project page opened",
+   "language": "en",
+   "content_html": "<p>This page collects everything about the project: where it stands, what is planned, and news as they come. Nothing is released for the game yet. Every post lands in the RSS feed with tags for the game, the language and the type of post, so a reader can follow one game, one language or everything at once. The list of games slides out from the right edge of the page.</p>",
+   "date_published": "2026-12-19T12:00:00Z",
+   "tags": [
+    "game:deltarune",
+    "lang:en",
+    "type:status",
+    "ai-generated",
+    "fan-mod"
+   ]
+  },
+  {
+   "id": "https://famousmonsterr.github.io/ck3/page-opened/en",
+   "url": "https://famousmonsterr.github.io/#post-page-opened-en",
+   "title": "Project page opened",
+   "language": "en",
+   "content_html": "<p>This page collects everything about the project: where it stands, what is planned, and news as they come. Nothing is released for the game yet. Every post lands in the RSS feed with tags for the game, the language and the type of post, so a reader can follow one game, one language or everything at once. The list of games slides out from the right edge of the page.</p>",
+   "date_published": "2026-12-19T12:00:00Z",
+   "tags": [
+    "game:ck3",
+    "lang:en",
+    "type:status",
+    "ai-generated",
+    "fan-mod"
+   ]
+  },
+  {
+   "id": "https://famousmonsterr.github.io/rimworld/page-opened/en",
+   "url": "https://famousmonsterr.github.io/#post-page-opened-en",
+   "title": "Project page opened",
+   "language": "en",
+   "content_html": "<p>This page collects everything about the project: where it stands, what is planned, and news as they come. Nothing is released for the game yet. Every post lands in the RSS feed with tags for the game, the language and the type of post, so a reader can follow one game, one language or everything at once. The list of games slides out from the right edge of the page.</p>",
+   "date_published": "2026-12-19T12:00:00Z",
+   "tags": [
+    "game:rimworld",
+    "lang:en",
+    "type:status",
+    "ai-generated",
+    "fan-mod"
+   ]
+  }
+ ]
+}
