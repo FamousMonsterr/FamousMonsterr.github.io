@@ -84,6 +84,14 @@
     "ru": "Bluesky"
    },
    "url": "https://bsky.app/profile/famousmonsterr.bsky.social"
+  },
+  {
+   "id": "reddit",
+   "label": {
+    "en": "Reddit (studio profile)",
+    "ru": "Reddit (профиль студии)"
+   },
+   "url": "https://www.reddit.com/user/FamousMonsterrVoice/"
   }
  ],
  "support": {
