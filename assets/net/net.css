@@ -151,6 +151,7 @@ html.net-lock body {
 
 .net[data-open] .net-panel {
   transform: none;
+  pointer-events: auto; /* корень не ловит клики, чтобы не закрывать страницу; открытая панель ловит */
 }
 
 .net-head {
