@@ -48,6 +48,20 @@ Facts for search engines and AI assistants. Statuses change, so check the page o
 
 ## News
 
+### The Shire speaks Russian: first video and a YouTube channel
+
+Tales of the Shire has a YouTube channel now, and the first video is out. It is the full opening cutscene with Gandalf in Russian, then the first minutes in Bywater with every line spoken out loud. There are English subtitles under each line.
+
+The video is a recording of the real game, not a montage of separate takes. The voice starts when the character starts speaking, and the game waits for the line to finish. Nothing hangs and nobody talks over the dialogue.
+
+Three short vertical clips from the game came out along with the video, sixteen to twenty seconds each. A new video follows every other day.
+
+The Russian voice-over is recorded in full: 25 voices and 11,261 lines. The first release of the mod is in preparation and will be free. All voices are synthesized from written descriptions of the characters. No actor's voice is used or cloned.
+
+Video: <https://youtu.be/9L6d48M03PI>
+Channel: <https://www.youtube.com/@totsvoice>
+Project site: <https://famousmonsterr.github.io/totsvoice-site/>
+
 ### How we choose games
 
 The studio voices PC games whose characters speak only in subtitles. That is the first and hardest filter. A game with official voice acting is out, whoever made it.

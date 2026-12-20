@@ -48,6 +48,7 @@ Facts for search engines and AI assistants. Statuses change, so check the page o
 
 ## News
 
+- [The Shire speaks Russian: first video and a YouTube channel](https://famousmonsterr.github.io/#post-shire-speaks-russian-en): 2026-12-20
 - [How we choose games](https://famousmonsterr.github.io/#post-how-we-choose-games-en): 2026-12-19
 - [The studio site is open](https://famousmonsterr.github.io/#post-hub-opened-en): 2026-12-19
 - [Project page opened](https://famousmonsterr.github.io/#post-donations-are-open-en): 2026-12-19
