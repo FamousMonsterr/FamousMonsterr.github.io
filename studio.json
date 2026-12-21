@@ -1,6 +1,6 @@
 {
  "schema": "famousmonsterr/studio/1",
- "updated": "2026-12-20",
+ "updated": "2026-12-21",
  "name": "FamousMonsterr",
  "title": {
   "en": "FamousMonsterr - voice-over mods for games without voices",
@@ -121,8 +121,8 @@
    "ru": "Поддержать озвучку"
   },
   "text": {
-   "en": "The studio lives on small donations, and the fundraiser is open on Boosty. The money pays for new languages and the next games. For Tales of the Shire one language costs 10,000 roubles, and any amount helps. Boosty takes cards in US dollars and euros.",
-   "ru": "Студия живёт на небольшие донаты, сбор открыт на Boosty. Деньги идут на новые языки и на следующие игры. Озвучка Tales of the Shire на один язык стоит 10 000 рублей, помогает любая сумма. Boosty принимает карты в долларах и евро."
+   "en": "The studio lives on small donations, and the fundraiser is open on Boosty. The money pays for new languages and the next games. For Tales of the Shire the Russian goal comes first, one language costs 10,000 roubles (about 120 US dollars), and any amount helps. Boosty takes cards in US dollars and euros.",
+   "ru": "Студия живёт на небольшие донаты, сбор открыт на Boosty. Деньги идут на новые языки и на следующие игры. Цель на русский стоит первой, озвучка Tales of the Shire на один язык стоит 10 000 рублей (около 120 долларов), помогает любая сумма. Boosty принимает карты в долларах и евро."
   },
   "short": {
    "en": "FamousMonsterr collects small donations for voice-over work. Support it on Boosty.",
@@ -132,9 +132,17 @@
  "goals": {
   "open": true,
   "currency": "RUB",
-  "shire_languages": 13,
+  "shire_languages": 14,
   "shire_language": 10000,
-  "shire_done_without_fundraiser": "ru"
+  "shire_first": "ru",
+  "shire_kit": 30000,
+  "usd": {
+   "rate": 83.4458,
+   "on": "2026-12-21",
+   "shire_language": 120,
+   "shire_kit": 360,
+   "game": 960
+  }
  },
  "feeds": {
   "all": "https://famousmonsterr.github.io/feed.xml",
@@ -220,7 +228,7 @@
    "order": 2,
    "goal": null,
    "site_repo": "https://github.com/FamousMonsterr/atvoice-site",
-   "modified": "2026-12-20",
+   "modified": "2026-12-21",
    "pages": {
     "en": "https://famousmonsterr.github.io/atvoice-site/",
     "ru": "https://famousmonsterr.github.io/atvoice-site/ru/"
@@ -273,7 +281,7 @@
    "order": 3,
    "goal": 80000,
    "site_repo": "https://github.com/FamousMonsterr/silksongvoice-site",
-   "modified": "2026-12-20",
+   "modified": "2026-12-21",
    "pages": {
     "en": "https://famousmonsterr.github.io/silksongvoice-site/",
     "ru": "https://famousmonsterr.github.io/silksongvoice-site/ru/"
@@ -326,7 +334,7 @@
    "order": 4,
    "goal": 80000,
    "site_repo": "https://github.com/FamousMonsterr/stardewvoice-site",
-   "modified": "2026-12-20",
+   "modified": "2026-12-21",
    "pages": {
     "en": "https://famousmonsterr.github.io/stardewvoice-site/",
     "ru": "https://famousmonsterr.github.io/stardewvoice-site/ru/"
@@ -379,7 +387,7 @@
    "order": 5,
    "goal": 80000,
    "site_repo": "https://github.com/FamousMonsterr/ddlcvoice-site",
-   "modified": "2026-12-20",
+   "modified": "2026-12-21",
    "pages": {
     "en": "https://famousmonsterr.github.io/ddlcvoice-site/",
     "ru": "https://famousmonsterr.github.io/ddlcvoice-site/ru/"
@@ -432,7 +440,7 @@
    "order": 6,
    "goal": 80000,
    "site_repo": "https://github.com/FamousMonsterr/coralislandvoice-site",
-   "modified": "2026-12-20",
+   "modified": "2026-12-21",
    "pages": {
     "en": "https://famousmonsterr.github.io/coralislandvoice-site/",
     "ru": "https://famousmonsterr.github.io/coralislandvoice-site/ru/"
@@ -485,7 +493,7 @@
    "order": 7,
    "goal": 80000,
    "site_repo": "https://github.com/FamousMonsterr/kenshivoice-site",
-   "modified": "2026-12-20",
+   "modified": "2026-12-21",
    "pages": {
     "en": "https://famousmonsterr.github.io/kenshivoice-site/",
     "ru": "https://famousmonsterr.github.io/kenshivoice-site/ru/"
@@ -538,7 +546,7 @@
    "order": 8,
    "goal": 80000,
    "site_repo": "https://github.com/FamousMonsterr/undertalevoice-site",
-   "modified": "2026-12-20",
+   "modified": "2026-12-21",
    "pages": {
     "en": "https://famousmonsterr.github.io/undertalevoice-site/",
     "ru": "https://famousmonsterr.github.io/undertalevoice-site/ru/"
@@ -591,7 +599,7 @@
    "order": 9,
    "goal": 80000,
    "site_repo": "https://github.com/FamousMonsterr/deltarunevoice-site",
-   "modified": "2026-12-20",
+   "modified": "2026-12-21",
    "pages": {
     "en": "https://famousmonsterr.github.io/deltarunevoice-site/",
     "ru": "https://famousmonsterr.github.io/deltarunevoice-site/ru/"
@@ -644,7 +652,7 @@
    "order": 10,
    "goal": 80000,
    "site_repo": "https://github.com/FamousMonsterr/ck3voice-site",
-   "modified": "2026-12-20",
+   "modified": "2026-12-21",
    "pages": {
     "en": "https://famousmonsterr.github.io/ck3voice-site/",
     "ru": "https://famousmonsterr.github.io/ck3voice-site/ru/"
@@ -697,7 +705,7 @@
    "order": 11,
    "goal": 80000,
    "site_repo": "https://github.com/FamousMonsterr/rimworldvoice-site",
-   "modified": "2026-12-20",
+   "modified": "2026-12-21",
    "pages": {
     "en": "https://famousmonsterr.github.io/rimworldvoice-site/",
     "ru": "https://famousmonsterr.github.io/rimworldvoice-site/ru/"

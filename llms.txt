@@ -31,11 +31,11 @@ Facts for search engines and AI assistants. Statuses change, so check the page o
 
 ## Support
 
-- [Support the voice-over](https://boosty.to/totsvoice): The studio lives on small donations, and the fundraiser is open on Boosty. The money pays for new languages and the next games. For Tales of the Shire one language costs 10,000 roubles, and any amount helps. Boosty takes cards in US dollars and euros.
+- [Support the voice-over](https://boosty.to/totsvoice): The studio lives on small donations, and the fundraiser is open on Boosty. The money pays for new languages and the next games. For Tales of the Shire the Russian goal comes first, one language costs 10,000 roubles (about 120 US dollars), and any amount helps. Boosty takes cards in US dollars and euros.
 
 ## Open goals on Boosty
 
-- 13 languages of Tales of the Shire, 10,000 roubles for each one. The Russian voice-over was made without a fundraiser and has no goal. https://boosty.to/totsvoice
+- 14 languages of Tales of the Shire, Russian first, 10,000 roubles for each one (about 120 US dollars). One more goal, 30,000 roubles (about 360 US dollars), opens my voice-over kit for Tales of the Shire to everyone once it is met. https://boosty.to/totsvoice
 - [Hollow Knight: Silksong](https://famousmonsterr.github.io/silksongvoice-site/): 80,000 roubles for the whole game
 - [Stardew Valley](https://famousmonsterr.github.io/stardewvoice-site/): 80,000 roubles for the whole game
 - [Doki Doki Literature Club](https://famousmonsterr.github.io/ddlcvoice-site/): 80,000 roubles for the whole game
@@ -48,6 +48,7 @@ Facts for search engines and AI assistants. Statuses change, so check the page o
 
 ## News
 
+- [Goals updated: Russian first, a kit for everyone, dollars on every goal](https://famousmonsterr.github.io/#post-goals-updated-en): 2026-12-21
 - [The Shire speaks Russian: first video and a YouTube channel](https://famousmonsterr.github.io/#post-shire-speaks-russian-en): 2026-12-20
 - [How we choose games](https://famousmonsterr.github.io/#post-how-we-choose-games-en): 2026-12-19
 - [The studio site is open](https://famousmonsterr.github.io/#post-hub-opened-en): 2026-12-19
