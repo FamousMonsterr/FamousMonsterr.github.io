@@ -368,6 +368,7 @@ html.net-lock body {
   background: currentColor;
 }
 
+.net-game[data-status="released"] .net-status,
 .net-game[data-status="release-prep"] .net-status,
 .net-game[data-status="in-progress"] .net-status,
 .net-game[data-status="first"] .net-status {

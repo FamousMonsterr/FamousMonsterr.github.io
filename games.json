@@ -1,5 +1,5 @@
 {
- "v": "2026-12-21T09:00:00Z",
+ "v": "2026-12-26T09:00:00Z",
  "name": "FamousMonsterr",
  "hub": "https://famousmonsterr.github.io/",
  "links": [
@@ -102,14 +102,14 @@
     "ru": "Adventure Time: Pirates of the Enchiridion"
    },
    "note": {
-    "en": "Russian voice-over built and tested in the game. Release date to be announced.",
-    "ru": "Русская озвучка собрана и проверена в игре. Дата выпуска будет объявлена."
+    "en": "Russian voice-over 1.3.0 is out: 1313 voiced lines, 18 characters, free installer.",
+    "ru": "Русская озвучка 1.3.0 вышла: 1313 реплик, 18 героев, бесплатный установщик."
    },
    "langs": {
-    "en": "Russian first",
-    "ru": "Сначала русский"
+    "en": "Russian (released)",
+    "ru": "Русский (выпущен)"
    },
-   "status": "in-progress",
+   "status": "released",
    "wave": 0,
    "url": "https://famousmonsterr.github.io/atvoice-site/",
    "hue": 190,

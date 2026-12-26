@@ -572,6 +572,7 @@ p + p {
   white-space: nowrap;
 }
 
+.chip[data-status="released"],
 .chip[data-status="release-prep"],
 .chip[data-status="in-progress"],
 .chip[data-status="first"] {

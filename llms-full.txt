@@ -9,7 +9,7 @@ Facts for search engines and AI assistants. Statuses change, so check the page o
 ## Projects
 
 - [Tales of the Shire (TotsVoice)](https://famousmonsterr.github.io/totsvoice-site/): Russian voice-over recorded in full, 11,261 lines. First release in preparation. Status: Release in preparation.
-- [Adventure Time: Pirates of the Enchiridion](https://famousmonsterr.github.io/atvoice-site/): Russian voice-over built and tested in the game. Release date to be announced. Status: In progress.
+- [Adventure Time: Pirates of the Enchiridion](https://famousmonsterr.github.io/atvoice-site/): Russian voice-over 1.3.0 is out: 1313 voiced lines, 18 characters, free installer. Status: Released.
 - [Hollow Knight: Silksong](https://famousmonsterr.github.io/silksongvoice-site/): First new game in line. Market research done, nothing released yet. Status: First in line.
 - [Stardew Valley](https://famousmonsterr.github.io/stardewvoice-site/): Planned. The whole town, every season, starting in Russian. Status: Wave 1.
 - [Doki Doki Literature Club](https://famousmonsterr.github.io/ddlcvoice-site/): Planned. Four voices carry the whole story. Status: Wave 1.
@@ -47,6 +47,23 @@ Facts for search engines and AI assistants. Statuses change, so check the page o
 - [RimWorld](https://famousmonsterr.github.io/rimworldvoice-site/): 80,000 roubles for the whole game
 
 ## News
+
+### ATRussianVoice 1.3.0 is out: Russian voices for Adventure Time
+
+Adventure Time: Pirates of the Enchiridion shipped with English voices and no Russian anywhere. Today the Russian fan voice-over ATRussianVoice 1.3.0 is out: 1313 story lines across 18 main characters, about 73 minutes of speech, with each Russian line fitting the exact slot of its English original. Crowd chatter, shouts and sea shanties stay in English with Russian subtitles.
+
+All voices are synthesized from written descriptions of the characters, and no real actor's voice is used or cloned. The mod is unofficial, contains no game files and keeps the English original ready to switch back any time via F8 or the settings menu.
+
+Watch the full release video and three YouTube Shorts, grab the free Windows installer on GitHub, and read the step-by-step instructions on the project site.
+
+Project site: <https://famousmonsterr.github.io/atvoice-site/>
+Installer: <https://github.com/FamousMonsterr/ATRussianVoice/releases/tag/v1.3.0>
+Release video: <https://youtu.be/jC0GXCg1O-0>
+Short 1 (Another comet): <https://youtube.com/shorts/4psHYU5Yvjk>
+Short 2 (BMO battery): <https://youtube.com/shorts/9rAFC1bE934>
+Short 3 (Jake wakes Finn): <https://youtube.com/shorts/rulpZB4VJ4M>
+Boosty: <https://boosty.to/totsvoice/posts/c984036c-61ce-430b-b0ab-c347880614c8>
+Discord: <https://discord.gg/eaqKZHJM2Y>
 
 ### Goals updated: Russian first, a kit for everyone, dollars on every goal
 
@@ -190,7 +207,7 @@ In parallel, after the Russian one. Each language is voiced from the original En
 
 ## Summary files of the project sites
 
-- [Adventure Time: Pirates of the Enchiridion](https://famousmonsterr.github.io/atvoice-site/llms.txt): Russian voice-over built and tested in the game. Release date to be announced.
+- [Adventure Time: Pirates of the Enchiridion](https://famousmonsterr.github.io/atvoice-site/llms.txt): Russian voice-over 1.3.0 is out: 1313 voiced lines, 18 characters, free installer.
 - [Hollow Knight: Silksong](https://famousmonsterr.github.io/silksongvoice-site/llms.txt): First new game in line. Market research done, nothing released yet.
 - [Stardew Valley](https://famousmonsterr.github.io/stardewvoice-site/llms.txt): Planned. The whole town, every season, starting in Russian.
 - [Doki Doki Literature Club](https://famousmonsterr.github.io/ddlcvoice-site/llms.txt): Planned. Four voices carry the whole story.

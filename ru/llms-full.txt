@@ -9,7 +9,7 @@
 ## Проекты
 
 - [Tales of the Shire (TotsVoice)](https://famousmonsterr.github.io/totsvoice-site/): Русская озвучка записана полностью, 11 261 реплика. Готовится первый выпуск. Состояние: Готовится выпуск.
-- [Adventure Time: Pirates of the Enchiridion](https://famousmonsterr.github.io/atvoice-site/): Русская озвучка собрана и проверена в игре. Дата выпуска будет объявлена. Состояние: В работе.
+- [Adventure Time: Pirates of the Enchiridion](https://famousmonsterr.github.io/atvoice-site/): Русская озвучка 1.3.0 вышла: 1313 реплик, 18 героев, бесплатный установщик. Состояние: Выпущен.
 - [Hollow Knight: Silksong](https://famousmonsterr.github.io/silksongvoice-site/): Первая новая игра в очереди. Рынок изучен, пока ничего не выпущено. Состояние: Первая в очереди.
 - [Stardew Valley](https://famousmonsterr.github.io/stardewvoice-site/): В планах. Весь город во все времена года, начиная с русского. Состояние: Волна 1.
 - [Doki Doki Literature Club](https://famousmonsterr.github.io/ddlcvoice-site/): В планах. Четыре голоса держат всю историю. Состояние: Волна 1.
@@ -47,6 +47,23 @@
 - [RimWorld](https://famousmonsterr.github.io/rimworldvoice-site/): 80 000 рублей на всю игру
 
 ## Новости
+
+### Вышла ATRussianVoice 1.3.0: русская озвучка Adventure Time
+
+Русская озвучка вышла. Adventure Time: Pirates of the Enchiridion продавалась с английскими голосами и без русского текста, а теперь бесплатный мод ATRussianVoice 1.3.0 добавляет 1313 озвученных сюжетных реплик 18 главных героев, это около 73 минут речи. Каждая фраза уложена ровно в длительность английской, поэтому массовка, возгласы и морские песни остаются на английском с русскими субтитрами.
+
+Все голоса синтезированы по письменным описаниям персонажей, актёров не клонирую. Мод неофициальный, файлов игры в нём нет, а оригинальную озвучку всегда можно вернуть кнопкой F8 или в меню настроек.
+
+На странице проекта лежит инструкция по установке и ссылка на бесплатный установщик для Windows, а ролик выпуска и три вертикальных отрывка уже открыты на YouTube.
+
+Сайт проекта: <https://famousmonsterr.github.io/atvoice-site/>
+Установщик: <https://github.com/FamousMonsterr/ATRussianVoice/releases/tag/v1.3.0>
+Ролик выпуска: <https://youtu.be/jC0GXCg1O-0>
+Короткий ролик 1 (комета): <https://youtube.com/shorts/4psHYU5Yvjk>
+Короткий ролик 2 (БиМО): <https://youtube.com/shorts/9rAFC1bE934>
+Короткий ролик 3 (Джейк будит Финна): <https://youtube.com/shorts/rulpZB4VJ4M>
+Boosty: <https://boosty.to/totsvoice/posts/c984036c-61ce-430b-b0ab-c347880614c8>
+Discord: <https://discord.gg/eaqKZHJM2Y>
 
 ### Цели обновились: русский первым, набор для всех, доллары у каждой цели
 
@@ -190,7 +207,7 @@
 
 ## Сводки сайтов проектов
 
-- [Adventure Time: Pirates of the Enchiridion](https://famousmonsterr.github.io/atvoice-site/llms.txt): Русская озвучка собрана и проверена в игре. Дата выпуска будет объявлена.
+- [Adventure Time: Pirates of the Enchiridion](https://famousmonsterr.github.io/atvoice-site/llms.txt): Русская озвучка 1.3.0 вышла: 1313 реплик, 18 героев, бесплатный установщик.
 - [Hollow Knight: Silksong](https://famousmonsterr.github.io/silksongvoice-site/llms.txt): Первая новая игра в очереди. Рынок изучен, пока ничего не выпущено.
 - [Stardew Valley](https://famousmonsterr.github.io/stardewvoice-site/llms.txt): В планах. Весь город во все времена года, начиная с русского.
 - [Doki Doki Literature Club](https://famousmonsterr.github.io/ddlcvoice-site/llms.txt): В планах. Четыре голоса держат всю историю.
